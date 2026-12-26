@@ -1,0 +1,1101 @@
+match_id,season,venue,team1,team2,winner,toss_winner,win_by_runs,win_by_wickets,player_of_match,toss_match_win
+1,2014,Eden Gardens,DC,KKR,KKR,DC,0,0,Player 77,0
+2,2021,Eden Gardens,CSK,LSG,LSG,LSG,0,0,Player 57,1
+3,2023,Chinnaswamy,MI,GT,GT,MI,8,0,Player 80,0
+4,2013,Rajiv Gandhi,SRH,GT,SRH,SRH,33,0,Player 166,1
+5,2025,Rajiv Gandhi,KKR,SRH,SRH,SRH,0,0,Player 62,1
+6,2010,Chepauk,CSK,RCB,CSK,RCB,0,4,Player 49,0
+7,2025,Rajiv Gandhi,DC,SRH,DC,DC,0,5,Player 109,1
+8,2011,Chepauk,LSG,SRH,LSG,SRH,44,5,Player 206,0
+9,2014,Arun Jaitley,RCB,DC,DC,DC,24,0,Player 140,1
+10,2025,Chinnaswamy,LSG,CSK,CSK,CSK,0,5,Player 214,1
+11,2025,Eden Gardens,GT,RCB,GT,RCB,65,3,Player 184,0
+12,2008,Chepauk,MI,RCB,MI,RCB,6,0,Player 84,0
+13,2009,Chinnaswamy,LSG,MI,LSG,LSG,31,7,Player 39,1
+14,2014,Eden Gardens,PBKS,DC,PBKS,DC,0,0,Player 209,0
+15,2019,Arun Jaitley,SRH,RR,SRH,RR,0,9,Player 129,0
+16,2009,Eden Gardens,RCB,DC,DC,DC,0,1,Player 175,1
+17,2020,Chinnaswamy,LSG,SRH,LSG,SRH,4,4,Player 46,0
+18,2009,Rajiv Gandhi,MI,DC,MI,DC,0,0,Player 211,0
+19,2014,Eden Gardens,GT,DC,GT,DC,33,0,Player 69,0
+20,2017,Wankhede,RR,RCB,RCB,RR,28,1,Player 94,0
+21,2014,Arun Jaitley,SRH,MI,SRH,MI,0,0,Player 184,0
+22,2025,Arun Jaitley,LSG,KKR,KKR,KKR,0,6,Player 152,1
+23,2013,Chinnaswamy,RR,CSK,RR,RR,0,0,Player 171,1
+24,2016,Arun Jaitley,KKR,RCB,KKR,KKR,0,0,Player 199,1
+25,2009,Wankhede,DC,RR,DC,RR,0,0,Player 7,0
+26,2013,Wankhede,RR,LSG,RR,LSG,22,2,Player 63,0
+27,2025,Arun Jaitley,MI,SRH,SRH,SRH,0,0,Player 154,1
+28,2016,Chepauk,RCB,LSG,RCB,RCB,75,8,Player 232,1
+29,2016,Arun Jaitley,CSK,SRH,CSK,SRH,0,9,Player 215,0
+30,2008,Arun Jaitley,MI,CSK,MI,MI,66,0,Player 148,1
+31,2011,Wankhede,LSG,KKR,LSG,LSG,20,0,Player 205,1
+32,2020,Rajiv Gandhi,LSG,KKR,LSG,KKR,0,4,Player 166,0
+33,2024,Wankhede,RR,KKR,RR,RR,0,0,Player 111,1
+34,2012,Wankhede,RCB,MI,MI,RCB,0,0,Player 197,0
+35,2017,Arun Jaitley,GT,MI,GT,MI,0,0,Player 172,0
+36,2018,Wankhede,DC,LSG,LSG,LSG,5,0,Player 177,1
+37,2022,Chepauk,PBKS,DC,PBKS,PBKS,0,0,Player 84,1
+38,2009,Arun Jaitley,PBKS,LSG,LSG,LSG,0,0,Player 218,1
+39,2017,Wankhede,MI,SRH,SRH,MI,50,0,Player 195,0
+40,2013,Rajiv Gandhi,LSG,RR,RR,LSG,48,3,Player 216,0
+41,2009,Arun Jaitley,SRH,KKR,KKR,SRH,61,4,Player 241,0
+42,2023,Rajiv Gandhi,LSG,GT,LSG,LSG,0,0,Player 169,1
+43,2022,Rajiv Gandhi,CSK,PBKS,CSK,CSK,0,7,Player 177,1
+44,2009,Eden Gardens,CSK,PBKS,CSK,PBKS,15,9,Player 137,0
+45,2012,Wankhede,CSK,RCB,RCB,CSK,0,0,Player 20,0
+46,2019,Chinnaswamy,KKR,GT,GT,KKR,0,6,Player 230,0
+47,2018,Chepauk,LSG,CSK,LSG,LSG,0,7,Player 219,1
+48,2009,Wankhede,GT,KKR,KKR,KKR,0,0,Player 87,1
+49,2021,Chepauk,SRH,LSG,LSG,LSG,0,0,Player 216,1
+50,2008,Eden Gardens,KKR,GT,GT,GT,58,1,Player 38,1
+51,2011,Arun Jaitley,RCB,PBKS,RCB,RCB,3,5,Player 5,1
+52,2022,Rajiv Gandhi,RCB,DC,RCB,RCB,26,6,Player 136,1
+53,2022,Eden Gardens,KKR,LSG,KKR,LSG,40,3,Player 22,0
+54,2020,Eden Gardens,RCB,DC,DC,DC,0,4,Player 161,1
+55,2014,Chinnaswamy,RR,MI,RR,MI,54,7,Player 78,0
+56,2013,Chinnaswamy,KKR,DC,KKR,DC,0,0,Player 157,0
+57,2013,Eden Gardens,GT,CSK,CSK,CSK,35,1,Player 176,1
+58,2008,Arun Jaitley,RR,SRH,SRH,SRH,0,7,Player 243,1
+59,2011,Wankhede,CSK,SRH,SRH,SRH,0,0,Player 185,1
+60,2020,Eden Gardens,RCB,RR,RCB,RR,60,2,Player 176,0
+61,2023,Chinnaswamy,PBKS,MI,PBKS,PBKS,5,2,Player 64,1
+62,2023,Wankhede,GT,RCB,GT,RCB,8,1,Player 51,0
+63,2020,Chepauk,MI,DC,MI,DC,0,4,Player 157,0
+64,2022,Chinnaswamy,MI,GT,MI,GT,79,0,Player 57,0
+65,2022,Eden Gardens,CSK,LSG,CSK,CSK,58,6,Player 25,1
+66,2024,Eden Gardens,RR,GT,GT,GT,0,4,Player 12,1
+67,2009,Chinnaswamy,CSK,RR,RR,CSK,0,0,Player 133,0
+68,2010,Chinnaswamy,KKR,SRH,SRH,SRH,0,2,Player 79,1
+69,2018,Wankhede,CSK,LSG,CSK,LSG,0,2,Player 70,0
+70,2010,Wankhede,KKR,LSG,LSG,LSG,63,0,Player 121,1
+71,2024,Rajiv Gandhi,KKR,SRH,KKR,SRH,54,7,Player 42,0
+72,2009,Chepauk,LSG,PBKS,LSG,LSG,20,5,Player 165,1
+73,2014,Rajiv Gandhi,DC,MI,DC,MI,26,0,Player 164,0
+74,2018,Wankhede,SRH,LSG,SRH,SRH,58,5,Player 23,1
+75,2020,Arun Jaitley,RR,SRH,RR,SRH,57,0,Player 151,0
+76,2009,Rajiv Gandhi,GT,CSK,CSK,CSK,56,0,Player 23,1
+77,2024,Eden Gardens,RR,MI,MI,RR,39,3,Player 16,0
+78,2018,Arun Jaitley,SRH,LSG,SRH,SRH,0,0,Player 189,1
+79,2016,Chepauk,SRH,RR,SRH,SRH,0,0,Player 28,1
+80,2023,Rajiv Gandhi,KKR,RR,RR,RR,25,2,Player 211,1
+81,2022,Eden Gardens,MI,KKR,KKR,MI,0,2,Player 145,0
+82,2010,Rajiv Gandhi,RCB,MI,MI,RCB,0,0,Player 22,0
+83,2016,Wankhede,DC,GT,DC,GT,0,0,Player 210,0
+84,2012,Arun Jaitley,PBKS,DC,PBKS,DC,89,2,Player 242,0
+85,2012,Chinnaswamy,MI,DC,MI,MI,87,9,Player 126,1
+86,2014,Eden Gardens,SRH,LSG,SRH,SRH,0,5,Player 132,1
+87,2014,Wankhede,CSK,GT,CSK,GT,65,7,Player 107,0
+88,2009,Arun Jaitley,DC,SRH,DC,SRH,0,6,Player 192,0
+89,2008,Chepauk,RR,CSK,CSK,CSK,28,6,Player 202,1
+90,2011,Chepauk,RCB,PBKS,PBKS,PBKS,0,0,Player 109,1
+91,2016,Rajiv Gandhi,CSK,SRH,SRH,SRH,0,7,Player 49,1
+92,2019,Arun Jaitley,CSK,MI,CSK,MI,0,0,Player 42,0
+93,2019,Chepauk,SRH,LSG,LSG,LSG,0,0,Player 161,1
+94,2020,Chinnaswamy,MI,SRH,MI,SRH,75,0,Player 90,0
+95,2024,Chinnaswamy,KKR,GT,KKR,GT,0,0,Player 194,0
+96,2016,Arun Jaitley,CSK,DC,CSK,DC,0,1,Player 28,0
+97,2021,Chinnaswamy,MI,KKR,MI,KKR,5,6,Player 210,0
+98,2025,Arun Jaitley,SRH,PBKS,SRH,PBKS,39,3,Player 70,0
+99,2024,Chepauk,RCB,MI,RCB,RCB,27,9,Player 114,1
+100,2022,Chinnaswamy,RR,LSG,LSG,RR,0,9,Player 154,0
+101,2024,Eden Gardens,LSG,SRH,LSG,LSG,7,0,Player 103,1
+102,2020,Rajiv Gandhi,RCB,LSG,LSG,LSG,0,4,Player 40,1
+103,2008,Arun Jaitley,SRH,KKR,SRH,KKR,65,0,Player 118,0
+104,2013,Eden Gardens,KKR,GT,GT,KKR,61,1,Player 176,0
+105,2015,Eden Gardens,CSK,LSG,LSG,CSK,21,5,Player 96,0
+106,2014,Rajiv Gandhi,PBKS,MI,MI,PBKS,0,0,Player 7,0
+107,2013,Arun Jaitley,CSK,PBKS,CSK,PBKS,89,5,Player 58,0
+108,2013,Rajiv Gandhi,CSK,MI,MI,CSK,27,0,Player 31,0
+109,2016,Arun Jaitley,LSG,KKR,LSG,LSG,0,0,Player 148,1
+110,2008,Rajiv Gandhi,MI,PBKS,MI,MI,37,0,Player 76,1
+111,2012,Chepauk,GT,RCB,RCB,GT,0,0,Player 38,0
+112,2017,Wankhede,RR,RCB,RCB,RCB,0,9,Player 64,1
+113,2024,Wankhede,PBKS,KKR,KKR,KKR,21,0,Player 173,1
+114,2011,Wankhede,SRH,GT,GT,SRH,0,6,Player 11,0
+115,2025,Arun Jaitley,RCB,LSG,RCB,RCB,0,1,Player 139,1
+116,2025,Wankhede,MI,DC,DC,MI,0,9,Player 9,0
+117,2008,Rajiv Gandhi,RR,GT,GT,GT,18,0,Player 94,1
+118,2021,Arun Jaitley,GT,RCB,GT,RCB,0,5,Player 178,0
+119,2020,Eden Gardens,RR,PBKS,PBKS,PBKS,29,0,Player 162,1
+120,2018,Arun Jaitley,RCB,DC,RCB,DC,0,9,Player 56,0
+121,2015,Arun Jaitley,GT,KKR,GT,GT,0,0,Player 216,1
+122,2021,Eden Gardens,PBKS,SRH,PBKS,PBKS,0,0,Player 50,1
+123,2022,Chinnaswamy,RR,PBKS,PBKS,PBKS,0,2,Player 228,1
+124,2019,Arun Jaitley,CSK,LSG,LSG,LSG,10,0,Player 9,1
+125,2020,Arun Jaitley,GT,LSG,LSG,LSG,0,0,Player 101,1
+126,2022,Rajiv Gandhi,RR,SRH,RR,RR,56,7,Player 19,1
+127,2008,Wankhede,DC,CSK,DC,DC,55,9,Player 223,1
+128,2024,Arun Jaitley,KKR,PBKS,KKR,KKR,83,1,Player 67,1
+129,2020,Rajiv Gandhi,LSG,PBKS,LSG,LSG,5,0,Player 136,1
+130,2023,Arun Jaitley,RCB,CSK,CSK,RCB,0,7,Player 61,0
+131,2013,Eden Gardens,DC,LSG,DC,DC,79,7,Player 26,1
+132,2009,Chepauk,RR,PBKS,PBKS,RR,0,7,Player 95,0
+133,2017,Rajiv Gandhi,MI,GT,MI,MI,0,8,Player 157,1
+134,2020,Eden Gardens,RCB,PBKS,PBKS,PBKS,38,6,Player 28,1
+135,2012,Rajiv Gandhi,RR,RCB,RCB,RCB,0,6,Player 9,1
+136,2012,Arun Jaitley,RCB,KKR,RCB,KKR,33,8,Player 79,0
+137,2013,Rajiv Gandhi,RR,MI,RR,RR,20,5,Player 92,1
+138,2008,Eden Gardens,KKR,LSG,KKR,LSG,0,0,Player 94,0
+139,2010,Chinnaswamy,DC,RCB,RCB,DC,0,0,Player 176,0
+140,2021,Wankhede,KKR,PBKS,KKR,KKR,31,0,Player 21,1
+141,2016,Wankhede,LSG,DC,DC,DC,0,5,Player 136,1
+142,2008,Rajiv Gandhi,MI,SRH,SRH,SRH,3,5,Player 206,1
+143,2009,Eden Gardens,MI,KKR,MI,KKR,0,3,Player 86,0
+144,2009,Chinnaswamy,KKR,SRH,SRH,KKR,0,0,Player 68,0
+145,2010,Chepauk,KKR,SRH,SRH,KKR,0,0,Player 205,0
+146,2010,Wankhede,DC,PBKS,PBKS,DC,0,0,Player 200,0
+147,2013,Eden Gardens,RCB,KKR,RCB,RCB,44,7,Player 177,1
+148,2024,Eden Gardens,CSK,MI,MI,CSK,0,0,Player 81,0
+149,2012,Chepauk,RR,CSK,CSK,RR,37,0,Player 46,0
+150,2013,Chepauk,LSG,GT,LSG,LSG,0,8,Player 248,1
+151,2021,Chinnaswamy,DC,LSG,DC,DC,0,1,Player 119,1
+152,2023,Wankhede,RR,SRH,RR,SRH,0,0,Player 72,0
+153,2014,Arun Jaitley,GT,RCB,RCB,GT,3,7,Player 223,0
+154,2008,Eden Gardens,MI,DC,DC,MI,0,0,Player 232,0
+155,2018,Chepauk,MI,DC,DC,MI,50,0,Player 124,0
+156,2017,Wankhede,MI,KKR,KKR,MI,0,0,Player 71,0
+157,2014,Wankhede,LSG,KKR,KKR,KKR,47,4,Player 159,1
+158,2013,Arun Jaitley,RCB,KKR,KKR,KKR,86,5,Player 65,1
+159,2024,Wankhede,LSG,RR,RR,RR,0,8,Player 188,1
+160,2021,Eden Gardens,CSK,KKR,KKR,CSK,87,0,Player 25,0
+161,2020,Eden Gardens,SRH,CSK,CSK,SRH,23,1,Player 51,0
+162,2019,Rajiv Gandhi,LSG,GT,GT,GT,34,6,Player 245,1
+163,2021,Chepauk,RR,GT,RR,RR,0,9,Player 127,1
+164,2017,Chepauk,KKR,RCB,RCB,KKR,65,2,Player 235,0
+165,2025,Wankhede,DC,GT,GT,GT,51,1,Player 31,1
+166,2020,Chepauk,GT,PBKS,GT,GT,0,1,Player 140,1
+167,2024,Wankhede,SRH,RR,SRH,RR,0,4,Player 243,0
+168,2025,Eden Gardens,RCB,DC,RCB,RCB,0,0,Player 83,1
+169,2020,Arun Jaitley,PBKS,SRH,SRH,SRH,0,7,Player 50,1
+170,2010,Chepauk,LSG,MI,LSG,LSG,41,0,Player 191,1
+171,2014,Wankhede,DC,RCB,RCB,RCB,32,0,Player 213,1
+172,2020,Wankhede,RR,SRH,SRH,SRH,0,0,Player 115,1
+173,2019,Chepauk,SRH,RR,SRH,SRH,0,0,Player 80,1
+174,2013,Eden Gardens,MI,CSK,CSK,MI,41,1,Player 148,0
+175,2014,Rajiv Gandhi,DC,SRH,SRH,SRH,73,0,Player 44,1
+176,2025,Arun Jaitley,PBKS,DC,PBKS,DC,47,8,Player 16,0
+177,2017,Chepauk,RR,KKR,KKR,RR,30,0,Player 211,0
+178,2013,Eden Gardens,GT,PBKS,PBKS,GT,88,3,Player 137,0
+179,2020,Rajiv Gandhi,KKR,DC,DC,KKR,3,5,Player 97,0
+180,2010,Rajiv Gandhi,DC,KKR,DC,DC,0,0,Player 161,1
+181,2011,Arun Jaitley,LSG,RR,LSG,RR,0,6,Player 245,0
+182,2021,Arun Jaitley,LSG,KKR,LSG,KKR,15,3,Player 110,0
+183,2025,Wankhede,SRH,GT,SRH,GT,50,0,Player 211,0
+184,2010,Eden Gardens,CSK,MI,MI,MI,7,8,Player 215,1
+185,2023,Eden Gardens,PBKS,RCB,RCB,RCB,78,3,Player 115,1
+186,2021,Arun Jaitley,PBKS,RCB,RCB,PBKS,0,4,Player 241,0
+187,2010,Chinnaswamy,MI,RR,MI,RR,0,8,Player 24,0
+188,2023,Wankhede,CSK,KKR,KKR,KKR,0,0,Player 28,1
+189,2024,Chinnaswamy,KKR,PBKS,PBKS,PBKS,82,1,Player 37,1
+190,2021,Chinnaswamy,CSK,KKR,KKR,KKR,0,6,Player 128,1
+191,2021,Eden Gardens,DC,CSK,CSK,DC,13,0,Player 84,0
+192,2010,Chepauk,SRH,PBKS,SRH,PBKS,5,0,Player 208,0
+193,2017,Eden Gardens,RR,RCB,RR,RCB,0,4,Player 68,0
+194,2008,Wankhede,MI,RCB,MI,MI,0,0,Player 46,1
+195,2020,Eden Gardens,CSK,MI,CSK,MI,6,5,Player 221,0
+196,2025,Chepauk,KKR,GT,KKR,GT,0,1,Player 102,0
+197,2025,Rajiv Gandhi,MI,RCB,MI,MI,0,1,Player 150,1
+198,2008,Rajiv Gandhi,KKR,MI,MI,MI,0,0,Player 245,1
+199,2025,Rajiv Gandhi,RR,CSK,RR,CSK,23,0,Player 76,0
+200,2010,Eden Gardens,DC,SRH,DC,SRH,0,0,Player 209,0
+201,2008,Wankhede,DC,MI,DC,DC,0,3,Player 143,1
+202,2008,Wankhede,PBKS,LSG,PBKS,LSG,0,0,Player 6,0
+203,2018,Chepauk,DC,KKR,KKR,KKR,7,9,Player 34,1
+204,2016,Wankhede,PBKS,GT,PBKS,PBKS,0,0,Player 151,1
+205,2013,Arun Jaitley,KKR,LSG,LSG,LSG,88,2,Player 164,1
+206,2024,Chepauk,SRH,DC,SRH,SRH,5,0,Player 128,1
+207,2018,Chepauk,KKR,CSK,CSK,KKR,0,8,Player 102,0
+208,2021,Rajiv Gandhi,MI,DC,DC,MI,5,0,Player 148,0
+209,2010,Chinnaswamy,PBKS,DC,PBKS,DC,0,0,Player 156,0
+210,2018,Arun Jaitley,SRH,CSK,SRH,CSK,0,4,Player 217,0
+211,2008,Arun Jaitley,GT,KKR,GT,GT,12,0,Player 55,1
+212,2014,Arun Jaitley,DC,LSG,LSG,LSG,0,0,Player 176,1
+213,2022,Rajiv Gandhi,DC,MI,MI,DC,0,3,Player 187,0
+214,2023,Chepauk,KKR,CSK,KKR,KKR,18,0,Player 161,1
+215,2021,Chinnaswamy,SRH,RCB,SRH,SRH,0,7,Player 125,1
+216,2008,Rajiv Gandhi,LSG,PBKS,PBKS,LSG,44,0,Player 93,0
+217,2012,Chepauk,CSK,KKR,KKR,CSK,67,0,Player 78,0
+218,2016,Chepauk,KKR,RR,KKR,RR,0,5,Player 143,0
+219,2013,Rajiv Gandhi,LSG,GT,GT,LSG,86,5,Player 150,0
+220,2013,Rajiv Gandhi,MI,LSG,MI,MI,50,0,Player 132,1
+221,2022,Wankhede,LSG,DC,DC,DC,22,0,Player 206,1
+222,2021,Wankhede,MI,CSK,CSK,MI,61,7,Player 69,0
+223,2024,Arun Jaitley,RR,KKR,KKR,KKR,72,8,Player 106,1
+224,2023,Rajiv Gandhi,MI,LSG,MI,LSG,0,8,Player 123,0
+225,2015,Chinnaswamy,KKR,RCB,RCB,RCB,0,9,Player 236,1
+226,2021,Chepauk,MI,KKR,MI,MI,0,2,Player 182,1
+227,2019,Eden Gardens,RCB,KKR,RCB,KKR,11,8,Player 129,0
+228,2023,Chepauk,CSK,MI,MI,MI,83,0,Player 85,1
+229,2015,Rajiv Gandhi,PBKS,GT,GT,PBKS,75,5,Player 112,0
+230,2019,Rajiv Gandhi,KKR,CSK,CSK,CSK,0,0,Player 140,1
+231,2018,Wankhede,DC,PBKS,DC,PBKS,67,8,Player 48,0
+232,2019,Chepauk,RCB,KKR,KKR,KKR,0,7,Player 110,1
+233,2020,Arun Jaitley,GT,PBKS,PBKS,GT,0,1,Player 170,0
+234,2018,Arun Jaitley,SRH,MI,MI,MI,0,0,Player 63,1
+235,2015,Chepauk,GT,KKR,KKR,KKR,0,0,Player 222,1
+236,2012,Wankhede,KKR,DC,DC,DC,0,0,Player 156,1
+237,2012,Wankhede,CSK,SRH,SRH,CSK,58,0,Player 141,0
+238,2019,Eden Gardens,KKR,DC,KKR,DC,0,6,Player 156,0
+239,2025,Chinnaswamy,RCB,MI,MI,RCB,28,2,Player 20,0
+240,2025,Arun Jaitley,DC,MI,MI,MI,47,4,Player 9,1
+241,2020,Chepauk,LSG,RR,RR,RR,57,0,Player 216,1
+242,2015,Rajiv Gandhi,DC,CSK,CSK,CSK,0,3,Player 204,1
+243,2013,Chepauk,LSG,MI,MI,LSG,3,9,Player 118,0
+244,2022,Rajiv Gandhi,GT,DC,GT,GT,46,7,Player 75,1
+245,2012,Chinnaswamy,KKR,SRH,KKR,SRH,0,2,Player 65,0
+246,2020,Rajiv Gandhi,MI,SRH,SRH,MI,37,0,Player 185,0
+247,2009,Arun Jaitley,CSK,PBKS,PBKS,PBKS,0,9,Player 49,1
+248,2015,Eden Gardens,DC,CSK,CSK,DC,18,5,Player 86,0
+249,2010,Chepauk,LSG,MI,LSG,LSG,0,5,Player 76,1
+250,2025,Arun Jaitley,MI,LSG,MI,MI,0,2,Player 214,1
+251,2014,Wankhede,SRH,GT,SRH,SRH,40,0,Player 42,1
+252,2020,Chinnaswamy,LSG,PBKS,LSG,LSG,0,4,Player 192,1
+253,2008,Chinnaswamy,MI,KKR,MI,KKR,8,3,Player 162,0
+254,2008,Chepauk,RR,MI,MI,RR,0,4,Player 159,0
+255,2020,Eden Gardens,RCB,RR,RCB,RCB,32,0,Player 211,1
+256,2021,Wankhede,LSG,MI,MI,LSG,61,8,Player 133,0
+257,2017,Chepauk,PBKS,MI,MI,PBKS,0,0,Player 118,0
+258,2010,Chepauk,MI,CSK,MI,MI,0,4,Player 243,1
+259,2015,Wankhede,LSG,CSK,LSG,LSG,14,0,Player 189,1
+260,2017,Chepauk,PBKS,DC,PBKS,DC,0,8,Player 238,0
+261,2013,Rajiv Gandhi,PBKS,MI,MI,PBKS,0,4,Player 194,0
+262,2024,Eden Gardens,GT,DC,GT,DC,0,0,Player 227,0
+263,2016,Chepauk,SRH,RR,SRH,RR,0,0,Player 185,0
+264,2020,Arun Jaitley,CSK,GT,GT,CSK,80,0,Player 114,0
+265,2010,Chinnaswamy,PBKS,DC,PBKS,DC,46,3,Player 46,0
+266,2017,Wankhede,DC,SRH,SRH,DC,0,0,Player 238,0
+267,2019,Wankhede,CSK,MI,MI,CSK,82,1,Player 120,0
+268,2014,Chinnaswamy,SRH,KKR,KKR,SRH,0,0,Player 140,0
+269,2017,Arun Jaitley,RR,GT,GT,GT,66,0,Player 218,1
+270,2020,Arun Jaitley,DC,RCB,RCB,RCB,0,0,Player 114,1
+271,2010,Arun Jaitley,LSG,CSK,CSK,LSG,13,1,Player 72,0
+272,2021,Eden Gardens,KKR,DC,DC,KKR,0,0,Player 27,0
+273,2022,Rajiv Gandhi,RR,KKR,KKR,RR,42,0,Player 123,0
+274,2017,Chepauk,MI,RR,RR,MI,0,3,Player 180,0
+275,2018,Rajiv Gandhi,SRH,DC,SRH,DC,0,8,Player 21,0
+276,2018,Eden Gardens,RR,DC,DC,RR,0,0,Player 89,0
+277,2014,Wankhede,MI,PBKS,MI,PBKS,0,0,Player 56,0
+278,2016,Chinnaswamy,CSK,PBKS,CSK,CSK,0,2,Player 142,1
+279,2017,Eden Gardens,DC,PBKS,PBKS,DC,0,2,Player 159,0
+280,2010,Chepauk,CSK,DC,CSK,CSK,82,3,Player 205,1
+281,2016,Chinnaswamy,CSK,RR,CSK,CSK,0,0,Player 157,1
+282,2021,Chepauk,RCB,KKR,KKR,KKR,85,9,Player 83,1
+283,2013,Eden Gardens,CSK,MI,MI,CSK,72,2,Player 174,0
+284,2013,Wankhede,PBKS,KKR,PBKS,KKR,0,0,Player 74,0
+285,2017,Eden Gardens,RCB,DC,DC,RCB,89,9,Player 30,0
+286,2018,Chinnaswamy,SRH,LSG,LSG,SRH,27,6,Player 244,0
+287,2012,Arun Jaitley,PBKS,SRH,SRH,PBKS,53,0,Player 181,0
+288,2022,Chinnaswamy,KKR,PBKS,KKR,PBKS,0,0,Player 222,0
+289,2025,Eden Gardens,GT,RCB,RCB,GT,0,0,Player 25,0
+290,2015,Chepauk,KKR,PBKS,KKR,KKR,83,1,Player 7,1
+291,2022,Chinnaswamy,MI,RR,RR,RR,21,1,Player 240,1
+292,2009,Rajiv Gandhi,DC,SRH,SRH,DC,89,0,Player 220,0
+293,2025,Eden Gardens,RR,DC,DC,DC,75,2,Player 77,1
+294,2015,Wankhede,LSG,PBKS,LSG,LSG,0,0,Player 116,1
+295,2021,Wankhede,SRH,DC,DC,DC,16,1,Player 107,1
+296,2018,Arun Jaitley,RCB,DC,RCB,RCB,31,9,Player 1,1
+297,2020,Arun Jaitley,KKR,RR,KKR,KKR,18,0,Player 136,1
+298,2025,Arun Jaitley,RCB,GT,RCB,RCB,0,2,Player 79,1
+299,2025,Chepauk,LSG,RR,RR,LSG,70,5,Player 195,0
+300,2015,Arun Jaitley,MI,CSK,MI,CSK,0,0,Player 227,0
+301,2018,Rajiv Gandhi,CSK,RR,CSK,CSK,24,0,Player 19,1
+302,2025,Wankhede,KKR,LSG,KKR,LSG,54,0,Player 69,0
+303,2017,Eden Gardens,SRH,MI,MI,SRH,76,0,Player 231,0
+304,2017,Chinnaswamy,RR,DC,DC,DC,8,0,Player 159,1
+305,2019,Chepauk,CSK,RCB,RCB,RCB,0,0,Player 246,1
+306,2022,Rajiv Gandhi,RCB,CSK,CSK,CSK,12,0,Player 153,1
+307,2016,Wankhede,PBKS,LSG,PBKS,LSG,0,8,Player 214,0
+308,2009,Chinnaswamy,RCB,CSK,RCB,CSK,0,5,Player 16,0
+309,2024,Wankhede,KKR,SRH,SRH,SRH,0,3,Player 170,1
+310,2011,Eden Gardens,CSK,RR,CSK,CSK,0,0,Player 47,1
+311,2019,Wankhede,SRH,RCB,SRH,SRH,21,0,Player 56,1
+312,2016,Arun Jaitley,SRH,MI,SRH,SRH,0,0,Player 244,1
+313,2016,Eden Gardens,RCB,CSK,CSK,CSK,0,1,Player 115,1
+314,2012,Eden Gardens,CSK,KKR,CSK,CSK,0,5,Player 239,1
+315,2018,Arun Jaitley,MI,RR,RR,RR,0,0,Player 84,1
+316,2022,Chinnaswamy,LSG,CSK,LSG,CSK,0,0,Player 6,0
+317,2021,Chepauk,MI,RR,MI,RR,0,0,Player 66,0
+318,2022,Arun Jaitley,SRH,RR,SRH,SRH,44,0,Player 147,1
+319,2010,Wankhede,LSG,GT,LSG,LSG,0,4,Player 137,1
+320,2011,Wankhede,MI,RR,MI,RR,14,0,Player 156,0
+321,2012,Chinnaswamy,GT,RR,RR,RR,81,5,Player 141,1
+322,2024,Eden Gardens,KKR,CSK,CSK,CSK,0,3,Player 86,1
+323,2009,Rajiv Gandhi,GT,SRH,SRH,GT,0,0,Player 131,0
+324,2011,Rajiv Gandhi,RR,SRH,SRH,RR,0,0,Player 82,0
+325,2025,Eden Gardens,PBKS,LSG,LSG,PBKS,69,4,Player 155,0
+326,2012,Rajiv Gandhi,SRH,DC,SRH,SRH,0,0,Player 135,1
+327,2013,Eden Gardens,DC,RCB,RCB,RCB,80,0,Player 16,1
+328,2017,Rajiv Gandhi,GT,PBKS,GT,PBKS,0,6,Player 88,0
+329,2010,Wankhede,KKR,PBKS,KKR,KKR,63,4,Player 221,1
+330,2014,Eden Gardens,KKR,SRH,SRH,SRH,0,0,Player 159,1
+331,2013,Eden Gardens,GT,CSK,CSK,GT,58,6,Player 18,0
+332,2022,Chinnaswamy,SRH,GT,GT,GT,44,0,Player 144,1
+333,2021,Eden Gardens,DC,MI,MI,DC,40,4,Player 196,0
+334,2024,Chepauk,RCB,RR,RR,RCB,7,0,Player 179,0
+335,2011,Rajiv Gandhi,RCB,MI,RCB,RCB,0,0,Player 94,1
+336,2018,Eden Gardens,LSG,SRH,SRH,SRH,0,6,Player 64,1
+337,2013,Arun Jaitley,CSK,LSG,LSG,LSG,58,0,Player 126,1
+338,2020,Rajiv Gandhi,GT,RCB,GT,GT,0,0,Player 7,1
+339,2024,Arun Jaitley,DC,LSG,LSG,DC,0,0,Player 9,0
+340,2018,Eden Gardens,LSG,RR,RR,LSG,66,0,Player 72,0
+341,2011,Wankhede,GT,PBKS,PBKS,PBKS,52,0,Player 141,1
+342,2016,Eden Gardens,LSG,KKR,KKR,LSG,0,1,Player 97,0
+343,2024,Arun Jaitley,DC,PBKS,DC,DC,0,0,Player 228,1
+344,2020,Wankhede,LSG,DC,DC,LSG,0,6,Player 233,0
+345,2023,Rajiv Gandhi,PBKS,LSG,PBKS,PBKS,0,0,Player 231,1
+346,2019,Wankhede,SRH,RR,SRH,SRH,0,0,Player 81,1
+347,2016,Rajiv Gandhi,CSK,DC,DC,CSK,86,0,Player 228,0
+348,2013,Chinnaswamy,RR,KKR,RR,RR,44,8,Player 195,1
+349,2020,Eden Gardens,RCB,LSG,RCB,RCB,0,2,Player 76,1
+350,2012,Rajiv Gandhi,MI,RR,MI,RR,0,6,Player 111,0
+351,2021,Chinnaswamy,PBKS,RR,PBKS,RR,0,0,Player 94,0
+352,2023,Chepauk,SRH,MI,MI,SRH,27,7,Player 195,0
+353,2022,Chinnaswamy,RR,DC,RR,RR,0,0,Player 82,1
+354,2021,Wankhede,GT,LSG,GT,LSG,60,5,Player 212,0
+355,2025,Chepauk,MI,LSG,MI,LSG,63,3,Player 65,0
+356,2016,Chepauk,SRH,KKR,KKR,SRH,46,4,Player 102,0
+357,2010,Arun Jaitley,RCB,GT,RCB,RCB,0,5,Player 201,1
+358,2016,Wankhede,RCB,RR,RCB,RCB,0,7,Player 79,1
+359,2010,Chepauk,MI,GT,MI,GT,0,0,Player 41,0
+360,2023,Eden Gardens,PBKS,RR,PBKS,RR,0,8,Player 32,0
+361,2008,Arun Jaitley,DC,CSK,CSK,DC,0,6,Player 201,0
+362,2013,Rajiv Gandhi,RR,SRH,RR,RR,20,9,Player 202,1
+363,2014,Chinnaswamy,CSK,RR,CSK,CSK,0,0,Player 164,1
+364,2019,Chinnaswamy,RCB,KKR,RCB,RCB,0,1,Player 31,1
+365,2010,Rajiv Gandhi,KKR,PBKS,KKR,PBKS,63,1,Player 129,0
+366,2018,Eden Gardens,KKR,RCB,RCB,RCB,0,9,Player 39,1
+367,2019,Eden Gardens,DC,RR,RR,RR,36,9,Player 50,1
+368,2020,Eden Gardens,KKR,SRH,KKR,KKR,0,2,Player 210,1
+369,2009,Chepauk,RR,CSK,CSK,RR,0,2,Player 86,0
+370,2019,Eden Gardens,RR,MI,MI,RR,0,0,Player 98,0
+371,2016,Eden Gardens,CSK,SRH,SRH,SRH,0,0,Player 18,1
+372,2015,Chepauk,RCB,MI,RCB,RCB,0,8,Player 171,1
+373,2008,Eden Gardens,GT,SRH,GT,SRH,0,2,Player 57,0
+374,2020,Arun Jaitley,GT,RR,RR,RR,66,0,Player 164,1
+375,2022,Arun Jaitley,CSK,SRH,SRH,CSK,0,1,Player 170,0
+376,2011,Rajiv Gandhi,MI,GT,GT,MI,0,7,Player 12,0
+377,2018,Rajiv Gandhi,CSK,MI,MI,CSK,69,0,Player 227,0
+378,2024,Wankhede,RR,KKR,KKR,KKR,0,0,Player 32,1
+379,2025,Wankhede,CSK,RR,RR,CSK,0,6,Player 234,0
+380,2023,Chinnaswamy,KKR,SRH,SRH,KKR,0,0,Player 21,0
+381,2008,Wankhede,DC,MI,MI,MI,0,5,Player 203,1
+382,2013,Eden Gardens,KKR,DC,DC,DC,79,0,Player 157,1
+383,2019,Eden Gardens,GT,SRH,SRH,GT,63,0,Player 114,0
+384,2022,Chinnaswamy,GT,SRH,SRH,SRH,0,6,Player 188,1
+385,2025,Rajiv Gandhi,GT,LSG,LSG,GT,0,9,Player 2,0
+386,2024,Arun Jaitley,KKR,PBKS,KKR,KKR,0,2,Player 143,1
+387,2012,Arun Jaitley,MI,SRH,MI,MI,14,7,Player 28,1
+388,2017,Eden Gardens,PBKS,SRH,PBKS,SRH,89,3,Player 23,0
+389,2018,Chinnaswamy,PBKS,SRH,PBKS,PBKS,67,6,Player 245,1
+390,2010,Wankhede,MI,KKR,MI,MI,89,0,Player 192,1
+391,2008,Rajiv Gandhi,KKR,CSK,CSK,KKR,0,4,Player 147,0
+392,2023,Eden Gardens,GT,DC,DC,GT,0,1,Player 16,0
+393,2011,Arun Jaitley,GT,KKR,GT,KKR,0,1,Player 115,0
+394,2008,Arun Jaitley,LSG,KKR,LSG,LSG,0,0,Player 191,1
+395,2016,Chinnaswamy,MI,RCB,MI,RCB,2,3,Player 88,0
+396,2016,Rajiv Gandhi,SRH,GT,GT,GT,0,0,Player 235,1
+397,2021,Wankhede,CSK,SRH,CSK,SRH,33,3,Player 92,0
+398,2009,Wankhede,SRH,RCB,RCB,RCB,0,0,Player 80,1
+399,2017,Chepauk,DC,GT,GT,DC,0,5,Player 25,0
+400,2018,Eden Gardens,RCB,DC,RCB,DC,87,0,Player 16,0
+401,2017,Arun Jaitley,RR,LSG,RR,RR,63,5,Player 165,1
+402,2024,Chinnaswamy,GT,RR,GT,GT,0,0,Player 144,1
+403,2021,Chepauk,PBKS,GT,GT,GT,0,0,Player 14,1
+404,2017,Arun Jaitley,RCB,CSK,RCB,RCB,56,7,Player 55,1
+405,2013,Eden Gardens,RR,RCB,RCB,RR,0,1,Player 44,0
+406,2016,Chinnaswamy,GT,LSG,GT,LSG,0,0,Player 146,0
+407,2010,Wankhede,PBKS,LSG,PBKS,PBKS,0,9,Player 112,1
+408,2012,Chinnaswamy,RCB,KKR,KKR,KKR,0,0,Player 212,1
+409,2023,Eden Gardens,MI,PBKS,MI,MI,26,1,Player 84,1
+410,2016,Eden Gardens,MI,LSG,MI,LSG,0,7,Player 34,0
+411,2012,Arun Jaitley,SRH,GT,SRH,SRH,0,0,Player 108,1
+412,2019,Eden Gardens,LSG,CSK,LSG,CSK,88,0,Player 58,0
+413,2024,Arun Jaitley,KKR,CSK,CSK,CSK,34,2,Player 142,1
+414,2016,Chinnaswamy,PBKS,KKR,PBKS,PBKS,0,0,Player 191,1
+415,2014,Rajiv Gandhi,DC,RR,RR,RR,31,0,Player 138,1
+416,2016,Arun Jaitley,SRH,DC,DC,DC,86,0,Player 161,1
+417,2022,Eden Gardens,MI,RR,MI,RR,0,4,Player 209,0
+418,2015,Arun Jaitley,KKR,RCB,RCB,KKR,16,0,Player 28,0
+419,2011,Chepauk,GT,KKR,GT,GT,0,0,Player 160,1
+420,2020,Rajiv Gandhi,DC,GT,GT,DC,0,0,Player 2,0
+421,2011,Arun Jaitley,RCB,MI,MI,RCB,0,1,Player 78,0
+422,2014,Arun Jaitley,RR,MI,MI,MI,0,7,Player 159,1
+423,2008,Chinnaswamy,RCB,DC,RCB,RCB,0,0,Player 40,1
+424,2013,Arun Jaitley,KKR,MI,KKR,KKR,0,0,Player 105,1
+425,2021,Eden Gardens,RR,KKR,KKR,KKR,61,0,Player 155,1
+426,2010,Chepauk,SRH,CSK,CSK,CSK,0,4,Player 45,1
+427,2012,Chinnaswamy,RR,LSG,LSG,LSG,10,0,Player 51,1
+428,2011,Wankhede,PBKS,MI,MI,MI,10,1,Player 85,1
+429,2022,Chepauk,SRH,KKR,SRH,KKR,70,2,Player 24,0
+430,2016,Arun Jaitley,DC,PBKS,DC,PBKS,0,9,Player 227,0
+431,2010,Chinnaswamy,KKR,CSK,CSK,CSK,86,0,Player 43,1
+432,2019,Eden Gardens,GT,MI,MI,GT,0,0,Player 209,0
+433,2022,Wankhede,CSK,LSG,CSK,CSK,0,0,Player 5,1
+434,2023,Eden Gardens,LSG,MI,MI,LSG,0,7,Player 139,0
+435,2008,Arun Jaitley,MI,RR,RR,RR,55,0,Player 130,1
+436,2016,Chepauk,DC,CSK,CSK,CSK,0,0,Player 110,1
+437,2012,Chepauk,LSG,DC,LSG,DC,0,7,Player 248,0
+438,2009,Chinnaswamy,RR,RCB,RR,RR,88,9,Player 203,1
+439,2019,Eden Gardens,RR,DC,RR,DC,0,4,Player 220,0
+440,2016,Arun Jaitley,LSG,RCB,RCB,RCB,0,7,Player 198,1
+441,2017,Arun Jaitley,SRH,KKR,KKR,SRH,0,0,Player 95,0
+442,2012,Wankhede,PBKS,GT,GT,PBKS,0,0,Player 160,0
+443,2009,Chepauk,GT,MI,GT,GT,0,1,Player 94,1
+444,2008,Chinnaswamy,SRH,CSK,SRH,SRH,0,7,Player 155,1
+445,2020,Rajiv Gandhi,KKR,GT,KKR,KKR,81,4,Player 224,1
+446,2020,Chinnaswamy,CSK,GT,GT,GT,0,5,Player 172,1
+447,2021,Arun Jaitley,MI,PBKS,PBKS,MI,0,7,Player 117,0
+448,2013,Eden Gardens,LSG,KKR,KKR,LSG,18,8,Player 164,0
+449,2012,Chinnaswamy,SRH,RR,SRH,SRH,29,0,Player 129,1
+450,2015,Wankhede,LSG,KKR,LSG,KKR,0,6,Player 154,0
+451,2008,Arun Jaitley,SRH,DC,DC,DC,0,0,Player 142,1
+452,2021,Rajiv Gandhi,RCB,DC,DC,DC,0,5,Player 138,1
+453,2010,Chinnaswamy,DC,RR,RR,RR,77,3,Player 26,1
+454,2018,Rajiv Gandhi,CSK,LSG,CSK,CSK,0,0,Player 128,1
+455,2025,Chepauk,GT,RR,RR,GT,9,0,Player 37,0
+456,2021,Rajiv Gandhi,DC,LSG,LSG,LSG,50,4,Player 69,1
+457,2012,Chepauk,GT,PBKS,GT,GT,52,0,Player 183,1
+458,2018,Chinnaswamy,GT,RR,RR,RR,0,8,Player 208,1
+459,2015,Rajiv Gandhi,GT,KKR,KKR,GT,30,9,Player 186,0
+460,2022,Chinnaswamy,DC,RR,RR,RR,50,0,Player 21,1
+461,2017,Wankhede,GT,KKR,KKR,KKR,86,0,Player 208,1
+462,2010,Chepauk,RR,DC,DC,DC,27,0,Player 165,1
+463,2019,Wankhede,RR,PBKS,PBKS,PBKS,0,8,Player 86,1
+464,2016,Chepauk,MI,RR,MI,MI,37,0,Player 189,1
+465,2021,Wankhede,MI,KKR,KKR,MI,78,0,Player 164,0
+466,2024,Eden Gardens,CSK,RCB,CSK,RCB,25,8,Player 37,0
+467,2012,Wankhede,KKR,LSG,KKR,LSG,54,0,Player 90,0
+468,2016,Wankhede,MI,CSK,MI,MI,0,0,Player 17,1
+469,2017,Chinnaswamy,DC,RCB,DC,DC,0,1,Player 158,1
+470,2016,Rajiv Gandhi,LSG,KKR,LSG,KKR,0,4,Player 21,0
+471,2010,Arun Jaitley,MI,DC,MI,MI,0,1,Player 247,1
+472,2023,Wankhede,RCB,SRH,RCB,RCB,0,8,Player 154,1
+473,2015,Rajiv Gandhi,CSK,MI,CSK,CSK,0,0,Player 129,1
+474,2015,Arun Jaitley,RCB,RR,RCB,RR,22,8,Player 18,0
+475,2015,Eden Gardens,LSG,PBKS,LSG,LSG,0,3,Player 29,1
+476,2017,Chinnaswamy,GT,DC,GT,DC,0,8,Player 67,0
+477,2014,Chinnaswamy,DC,CSK,CSK,CSK,16,0,Player 121,1
+478,2017,Chepauk,KKR,CSK,KKR,CSK,35,0,Player 44,0
+479,2017,Wankhede,SRH,MI,SRH,SRH,0,0,Player 39,1
+480,2010,Eden Gardens,PBKS,GT,GT,PBKS,0,1,Player 103,0
+481,2022,Chepauk,LSG,MI,LSG,MI,0,0,Player 58,0
+482,2014,Eden Gardens,RCB,SRH,SRH,RCB,74,6,Player 220,0
+483,2025,Chinnaswamy,CSK,GT,CSK,GT,76,4,Player 29,0
+484,2021,Chepauk,KKR,DC,DC,KKR,0,0,Player 63,0
+485,2017,Chepauk,LSG,RR,RR,RR,46,3,Player 144,1
+486,2011,Chepauk,SRH,GT,GT,SRH,75,0,Player 130,0
+487,2018,Eden Gardens,MI,KKR,MI,KKR,0,1,Player 100,0
+488,2016,Chinnaswamy,RCB,LSG,LSG,RCB,4,0,Player 147,0
+489,2010,Chinnaswamy,LSG,KKR,LSG,LSG,45,0,Player 10,1
+490,2021,Chepauk,CSK,PBKS,PBKS,PBKS,0,0,Player 58,1
+491,2010,Rajiv Gandhi,KKR,LSG,KKR,KKR,0,5,Player 114,1
+492,2024,Arun Jaitley,CSK,KKR,CSK,KKR,0,2,Player 134,0
+493,2025,Rajiv Gandhi,CSK,LSG,CSK,LSG,0,2,Player 68,0
+494,2025,Eden Gardens,PBKS,RR,RR,PBKS,0,6,Player 179,0
+495,2009,Rajiv Gandhi,PBKS,SRH,SRH,PBKS,0,2,Player 85,0
+496,2017,Arun Jaitley,SRH,GT,GT,GT,53,0,Player 2,1
+497,2012,Chinnaswamy,MI,RR,RR,MI,0,1,Player 31,0
+498,2022,Eden Gardens,LSG,RCB,RCB,RCB,86,5,Player 2,1
+499,2016,Chinnaswamy,RCB,RR,RCB,RCB,0,4,Player 209,1
+500,2011,Chinnaswamy,LSG,CSK,CSK,LSG,55,8,Player 87,0
+501,2016,Wankhede,SRH,GT,GT,SRH,42,0,Player 233,0
+502,2012,Chinnaswamy,SRH,DC,SRH,SRH,39,0,Player 137,1
+503,2011,Chinnaswamy,KKR,CSK,KKR,CSK,5,9,Player 229,0
+504,2025,Chepauk,SRH,KKR,KKR,SRH,0,0,Player 71,0
+505,2025,Wankhede,RR,LSG,RR,LSG,42,9,Player 189,0
+506,2025,Chinnaswamy,KKR,RR,KKR,RR,88,0,Player 134,0
+507,2009,Arun Jaitley,KKR,DC,DC,DC,0,6,Player 8,1
+508,2013,Eden Gardens,RCB,PBKS,PBKS,PBKS,33,0,Player 197,1
+509,2008,Eden Gardens,SRH,GT,GT,SRH,0,0,Player 73,0
+510,2024,Wankhede,RCB,MI,MI,RCB,31,0,Player 97,0
+511,2016,Chinnaswamy,CSK,PBKS,CSK,CSK,46,9,Player 1,1
+512,2019,Arun Jaitley,CSK,RCB,RCB,CSK,11,2,Player 237,0
+513,2008,Rajiv Gandhi,KKR,RCB,KKR,KKR,0,2,Player 42,1
+514,2021,Rajiv Gandhi,KKR,PBKS,PBKS,KKR,0,2,Player 204,0
+515,2011,Eden Gardens,PBKS,RR,PBKS,PBKS,0,0,Player 205,1
+516,2017,Chinnaswamy,PBKS,RR,PBKS,RR,89,0,Player 5,0
+517,2010,Chepauk,PBKS,DC,DC,DC,13,4,Player 142,1
+518,2014,Wankhede,RR,DC,DC,DC,0,1,Player 10,1
+519,2008,Chinnaswamy,LSG,RCB,RCB,RCB,82,0,Player 15,1
+520,2016,Arun Jaitley,CSK,SRH,SRH,SRH,0,0,Player 50,1
+521,2024,Eden Gardens,LSG,RR,LSG,LSG,0,4,Player 139,1
+522,2023,Chinnaswamy,GT,PBKS,PBKS,PBKS,0,0,Player 217,1
+523,2018,Wankhede,DC,CSK,CSK,CSK,76,0,Player 27,1
+524,2009,Arun Jaitley,DC,LSG,LSG,LSG,0,0,Player 9,1
+525,2016,Arun Jaitley,LSG,GT,GT,GT,0,4,Player 172,1
+526,2011,Wankhede,RCB,RR,RCB,RR,14,5,Player 39,0
+527,2025,Rajiv Gandhi,CSK,GT,GT,CSK,62,0,Player 238,0
+528,2017,Chinnaswamy,MI,GT,GT,MI,36,0,Player 216,0
+529,2014,Chinnaswamy,DC,RCB,DC,RCB,0,1,Player 111,0
+530,2008,Eden Gardens,MI,LSG,MI,MI,83,3,Player 19,1
+531,2015,Wankhede,DC,GT,GT,DC,15,9,Player 14,0
+532,2017,Chepauk,PBKS,RR,RR,RR,26,2,Player 204,1
+533,2008,Chepauk,DC,PBKS,PBKS,DC,0,1,Player 209,0
+534,2012,Rajiv Gandhi,GT,RR,GT,RR,0,0,Player 163,0
+535,2021,Chinnaswamy,SRH,GT,GT,SRH,0,4,Player 190,0
+536,2008,Arun Jaitley,RCB,MI,RCB,RCB,0,9,Player 128,1
+537,2019,Arun Jaitley,LSG,RCB,RCB,LSG,0,2,Player 147,0
+538,2019,Arun Jaitley,KKR,GT,GT,KKR,0,1,Player 139,0
+539,2025,Chinnaswamy,SRH,PBKS,SRH,PBKS,0,1,Player 120,0
+540,2020,Chinnaswamy,DC,KKR,KKR,KKR,0,0,Player 168,1
+541,2017,Wankhede,MI,KKR,MI,KKR,0,9,Player 66,0
+542,2025,Arun Jaitley,RR,SRH,RR,RR,0,6,Player 234,1
+543,2010,Chinnaswamy,RR,RCB,RR,RCB,13,0,Player 162,0
+544,2012,Chinnaswamy,SRH,RCB,SRH,SRH,0,9,Player 92,1
+545,2009,Rajiv Gandhi,RR,MI,RR,MI,0,1,Player 210,0
+546,2020,Chinnaswamy,LSG,MI,MI,MI,0,0,Player 5,1
+547,2022,Wankhede,RR,CSK,RR,CSK,0,0,Player 220,0
+548,2017,Chepauk,PBKS,LSG,PBKS,PBKS,0,0,Player 241,1
+549,2021,Rajiv Gandhi,RCB,RR,RCB,RR,0,9,Player 92,0
+550,2021,Chepauk,KKR,LSG,LSG,LSG,0,7,Player 106,1
+551,2021,Wankhede,DC,MI,DC,DC,0,3,Player 29,1
+552,2019,Chinnaswamy,KKR,RR,KKR,KKR,27,4,Player 123,1
+553,2013,Wankhede,LSG,RCB,LSG,RCB,56,0,Player 247,0
+554,2023,Eden Gardens,LSG,CSK,CSK,LSG,0,6,Player 96,0
+555,2010,Wankhede,KKR,GT,KKR,KKR,0,4,Player 90,1
+556,2017,Wankhede,DC,KKR,DC,DC,0,1,Player 107,1
+557,2009,Rajiv Gandhi,SRH,LSG,LSG,SRH,0,5,Player 121,0
+558,2008,Chepauk,KKR,RCB,KKR,RCB,0,2,Player 26,0
+559,2016,Chepauk,CSK,SRH,CSK,SRH,0,2,Player 167,0
+560,2016,Wankhede,LSG,RR,RR,LSG,0,0,Player 226,0
+561,2013,Chinnaswamy,DC,RR,RR,RR,64,4,Player 58,1
+562,2019,Eden Gardens,SRH,PBKS,PBKS,PBKS,0,7,Player 23,1
+563,2023,Rajiv Gandhi,RR,KKR,KKR,KKR,0,6,Player 221,1
+564,2017,Rajiv Gandhi,SRH,RCB,SRH,RCB,17,6,Player 98,0
+565,2024,Arun Jaitley,DC,LSG,LSG,LSG,0,0,Player 23,1
+566,2013,Arun Jaitley,LSG,DC,LSG,DC,0,7,Player 177,0
+567,2012,Chinnaswamy,RR,MI,RR,RR,0,4,Player 37,1
+568,2024,Rajiv Gandhi,GT,DC,GT,DC,0,0,Player 108,0
+569,2020,Wankhede,GT,RCB,GT,RCB,19,5,Player 202,0
+570,2024,Eden Gardens,LSG,DC,LSG,LSG,76,6,Player 182,1
+571,2021,Rajiv Gandhi,SRH,MI,MI,MI,64,0,Player 205,1
+572,2021,Eden Gardens,GT,DC,DC,GT,0,0,Player 59,0
+573,2019,Chepauk,MI,GT,GT,MI,87,0,Player 112,0
+574,2025,Arun Jaitley,GT,MI,MI,MI,0,0,Player 75,1
+575,2022,Chepauk,PBKS,GT,GT,GT,46,7,Player 50,1
+576,2023,Chepauk,RCB,MI,RCB,RCB,15,5,Player 135,1
+577,2008,Rajiv Gandhi,RCB,CSK,CSK,CSK,0,0,Player 141,1
+578,2023,Chepauk,CSK,KKR,CSK,KKR,0,2,Player 125,0
+579,2016,Chinnaswamy,LSG,GT,GT,LSG,61,0,Player 22,0
+580,2011,Chepauk,CSK,MI,MI,MI,0,0,Player 248,1
+581,2025,Rajiv Gandhi,GT,MI,GT,MI,0,5,Player 34,0
+582,2010,Eden Gardens,RR,MI,MI,MI,18,0,Player 47,1
+583,2014,Wankhede,LSG,RCB,RCB,LSG,73,4,Player 244,0
+584,2023,Arun Jaitley,LSG,GT,GT,GT,59,6,Player 148,1
+585,2014,Chepauk,KKR,LSG,KKR,LSG,0,0,Player 51,0
+586,2025,Chepauk,KKR,CSK,CSK,CSK,0,0,Player 180,1
+587,2024,Chepauk,GT,SRH,SRH,GT,0,4,Player 131,0
+588,2025,Arun Jaitley,MI,PBKS,MI,MI,18,5,Player 163,1
+589,2010,Chinnaswamy,KKR,DC,KKR,KKR,0,3,Player 45,1
+590,2013,Rajiv Gandhi,CSK,SRH,SRH,SRH,0,0,Player 238,1
+591,2011,Wankhede,KKR,MI,KKR,KKR,0,0,Player 60,1
+592,2016,Arun Jaitley,SRH,MI,MI,MI,0,0,Player 15,1
+593,2011,Chepauk,LSG,PBKS,PBKS,PBKS,39,5,Player 80,1
+594,2010,Chepauk,SRH,PBKS,SRH,PBKS,0,8,Player 37,0
+595,2020,Chepauk,DC,SRH,DC,DC,87,6,Player 28,1
+596,2011,Wankhede,GT,SRH,SRH,GT,0,8,Player 169,0
+597,2013,Chinnaswamy,MI,RCB,RCB,RCB,32,2,Player 2,1
+598,2008,Arun Jaitley,KKR,GT,GT,GT,0,9,Player 229,1
+599,2017,Wankhede,KKR,SRH,SRH,SRH,89,0,Player 218,1
+600,2024,Rajiv Gandhi,MI,DC,DC,DC,35,0,Player 102,1
+601,2009,Rajiv Gandhi,PBKS,CSK,PBKS,PBKS,0,0,Player 205,1
+602,2010,Arun Jaitley,MI,RCB,MI,RCB,47,9,Player 116,0
+603,2011,Rajiv Gandhi,KKR,SRH,KKR,SRH,0,6,Player 135,0
+604,2011,Chepauk,MI,RR,RR,RR,67,5,Player 96,1
+605,2015,Chepauk,RCB,PBKS,PBKS,RCB,0,2,Player 114,0
+606,2020,Rajiv Gandhi,RCB,LSG,LSG,RCB,0,4,Player 165,0
+607,2013,Arun Jaitley,RR,SRH,SRH,SRH,0,8,Player 155,1
+608,2012,Wankhede,MI,GT,MI,GT,88,0,Player 143,0
+609,2011,Wankhede,RR,KKR,RR,RR,0,0,Player 129,1
+610,2023,Arun Jaitley,LSG,RCB,LSG,LSG,78,4,Player 112,1
+611,2021,Chepauk,RCB,SRH,RCB,RCB,0,0,Player 240,1
+612,2016,Rajiv Gandhi,DC,RCB,RCB,RCB,0,0,Player 28,1
+613,2008,Wankhede,GT,LSG,LSG,LSG,0,0,Player 79,1
+614,2009,Rajiv Gandhi,KKR,CSK,CSK,CSK,0,6,Player 23,1
+615,2022,Chepauk,GT,RCB,GT,GT,0,1,Player 154,1
+616,2022,Rajiv Gandhi,KKR,DC,DC,DC,0,3,Player 21,1
+617,2020,Rajiv Gandhi,GT,KKR,KKR,KKR,52,2,Player 79,1
+618,2025,Wankhede,LSG,KKR,KKR,KKR,16,0,Player 96,1
+619,2023,Chepauk,PBKS,LSG,LSG,PBKS,0,0,Player 206,0
+620,2019,Rajiv Gandhi,RR,GT,GT,GT,0,3,Player 205,1
+621,2009,Wankhede,KKR,GT,GT,KKR,82,2,Player 20,0
+622,2021,Wankhede,DC,CSK,DC,DC,0,5,Player 63,1
+623,2008,Wankhede,DC,GT,DC,DC,0,4,Player 78,1
+624,2019,Rajiv Gandhi,MI,KKR,KKR,KKR,70,0,Player 159,1
+625,2013,Chepauk,LSG,DC,LSG,LSG,88,2,Player 21,1
+626,2008,Chinnaswamy,SRH,MI,MI,SRH,0,0,Player 246,0
+627,2025,Arun Jaitley,RCB,DC,DC,RCB,9,2,Player 200,0
+628,2010,Chepauk,LSG,KKR,LSG,LSG,41,0,Player 59,1
+629,2017,Rajiv Gandhi,KKR,RCB,KKR,KKR,55,2,Player 162,1
+630,2010,Chepauk,GT,KKR,GT,KKR,78,8,Player 246,0
+631,2023,Chinnaswamy,RCB,RR,RR,RCB,22,8,Player 163,0
+632,2022,Eden Gardens,KKR,SRH,KKR,SRH,83,0,Player 93,0
+633,2011,Chepauk,MI,RCB,MI,MI,0,0,Player 128,1
+634,2013,Arun Jaitley,RCB,LSG,RCB,LSG,37,0,Player 209,0
+635,2010,Eden Gardens,RCB,KKR,KKR,KKR,35,5,Player 205,1
+636,2011,Arun Jaitley,LSG,SRH,LSG,LSG,0,1,Player 200,1
+637,2016,Chepauk,LSG,PBKS,LSG,LSG,0,6,Player 186,1
+638,2010,Rajiv Gandhi,PBKS,DC,DC,PBKS,0,0,Player 193,0
+639,2014,Chepauk,SRH,CSK,SRH,CSK,61,3,Player 154,0
+640,2025,Chepauk,MI,RCB,MI,RCB,81,9,Player 104,0
+641,2018,Chepauk,RR,MI,RR,RR,13,6,Player 225,1
+642,2022,Rajiv Gandhi,LSG,MI,LSG,LSG,61,3,Player 210,1
+643,2012,Rajiv Gandhi,RR,PBKS,PBKS,PBKS,67,1,Player 154,1
+644,2025,Chepauk,RCB,GT,GT,GT,12,0,Player 126,1
+645,2023,Arun Jaitley,CSK,DC,CSK,DC,53,0,Player 106,0
+646,2016,Arun Jaitley,CSK,MI,MI,MI,0,9,Player 23,1
+647,2009,Chinnaswamy,PBKS,RR,RR,PBKS,7,5,Player 167,0
+648,2023,Arun Jaitley,RCB,LSG,RCB,RCB,3,1,Player 203,1
+649,2009,Wankhede,PBKS,LSG,LSG,PBKS,0,9,Player 121,0
+650,2025,Arun Jaitley,RR,LSG,LSG,LSG,72,8,Player 66,1
+651,2019,Wankhede,RR,KKR,RR,KKR,0,7,Player 243,0
+652,2018,Rajiv Gandhi,KKR,CSK,KKR,KKR,6,3,Player 28,1
+653,2010,Eden Gardens,DC,PBKS,PBKS,PBKS,0,1,Player 158,1
+654,2021,Eden Gardens,DC,RCB,RCB,DC,0,9,Player 62,0
+655,2019,Wankhede,MI,LSG,MI,LSG,0,7,Player 225,0
+656,2018,Arun Jaitley,KKR,CSK,CSK,KKR,0,8,Player 197,0
+657,2013,Arun Jaitley,GT,RCB,RCB,RCB,0,8,Player 171,1
+658,2011,Wankhede,LSG,KKR,LSG,LSG,51,0,Player 234,1
+659,2024,Chepauk,PBKS,RCB,PBKS,PBKS,73,7,Player 64,1
+660,2021,Chinnaswamy,RR,GT,RR,GT,0,1,Player 172,0
+661,2025,Arun Jaitley,GT,SRH,GT,GT,49,7,Player 59,1
+662,2015,Wankhede,SRH,MI,SRH,SRH,26,3,Player 64,1
+663,2025,Eden Gardens,LSG,DC,DC,LSG,22,2,Player 96,0
+664,2021,Arun Jaitley,MI,SRH,SRH,MI,18,0,Player 233,0
+665,2022,Wankhede,RR,GT,GT,GT,36,0,Player 207,1
+666,2022,Chinnaswamy,GT,MI,MI,GT,0,0,Player 99,0
+667,2025,Wankhede,SRH,PBKS,PBKS,PBKS,0,0,Player 66,1
+668,2016,Rajiv Gandhi,GT,MI,MI,MI,0,0,Player 195,1
+669,2021,Chinnaswamy,SRH,MI,MI,SRH,0,0,Player 228,0
+670,2025,Chepauk,PBKS,RCB,PBKS,PBKS,0,2,Player 5,1
+671,2024,Wankhede,DC,GT,GT,DC,16,1,Player 183,0
+672,2022,Rajiv Gandhi,RR,KKR,RR,KKR,88,5,Player 93,0
+673,2016,Rajiv Gandhi,KKR,SRH,SRH,KKR,0,8,Player 35,0
+674,2021,Rajiv Gandhi,MI,CSK,CSK,CSK,0,0,Player 113,1
+675,2022,Wankhede,MI,RCB,MI,RCB,3,3,Player 6,0
+676,2014,Arun Jaitley,DC,MI,MI,MI,0,7,Player 66,1
+677,2024,Eden Gardens,PBKS,CSK,CSK,PBKS,69,5,Player 104,0
+678,2020,Eden Gardens,DC,MI,MI,DC,15,1,Player 163,0
+679,2013,Wankhede,DC,LSG,LSG,DC,0,1,Player 184,0
+680,2018,Chepauk,MI,RR,RR,MI,6,4,Player 99,0
+681,2023,Arun Jaitley,RR,CSK,CSK,CSK,78,0,Player 115,1
+682,2018,Rajiv Gandhi,GT,SRH,SRH,GT,39,5,Player 21,0
+683,2015,Eden Gardens,GT,KKR,KKR,KKR,0,7,Player 245,1
+684,2009,Wankhede,PBKS,GT,GT,PBKS,0,4,Player 167,0
+685,2012,Eden Gardens,KKR,MI,MI,KKR,0,0,Player 23,0
+686,2022,Eden Gardens,GT,DC,GT,DC,0,5,Player 59,0
+687,2023,Wankhede,DC,MI,DC,MI,0,7,Player 97,0
+688,2010,Wankhede,RR,LSG,RR,RR,52,3,Player 174,1
+689,2022,Arun Jaitley,MI,GT,MI,MI,75,7,Player 176,1
+690,2013,Rajiv Gandhi,CSK,PBKS,PBKS,CSK,0,5,Player 6,0
+691,2019,Wankhede,PBKS,CSK,PBKS,CSK,4,0,Player 81,0
+692,2012,Chepauk,KKR,GT,KKR,KKR,62,0,Player 173,1
+693,2015,Arun Jaitley,MI,RR,MI,RR,0,1,Player 99,0
+694,2015,Arun Jaitley,SRH,DC,SRH,DC,0,5,Player 29,0
+695,2024,Eden Gardens,PBKS,DC,PBKS,PBKS,0,0,Player 199,1
+696,2025,Wankhede,PBKS,RR,PBKS,RR,0,0,Player 33,0
+697,2008,Rajiv Gandhi,RCB,MI,MI,MI,6,3,Player 78,1
+698,2019,Chinnaswamy,KKR,LSG,KKR,KKR,0,0,Player 143,1
+699,2019,Eden Gardens,LSG,CSK,LSG,CSK,0,1,Player 133,0
+700,2010,Chepauk,RCB,CSK,CSK,CSK,0,0,Player 48,1
+701,2014,Rajiv Gandhi,KKR,GT,GT,KKR,0,8,Player 247,0
+702,2014,Chepauk,RCB,CSK,RCB,RCB,13,3,Player 192,1
+703,2022,Arun Jaitley,SRH,KKR,KKR,KKR,0,6,Player 237,1
+704,2016,Rajiv Gandhi,KKR,SRH,SRH,SRH,0,1,Player 63,1
+705,2023,Eden Gardens,RCB,CSK,RCB,RCB,32,1,Player 26,1
+706,2023,Arun Jaitley,RCB,RR,RCB,RCB,7,4,Player 94,1
+707,2009,Arun Jaitley,GT,DC,GT,DC,43,0,Player 9,0
+708,2020,Chinnaswamy,SRH,MI,MI,MI,50,2,Player 228,1
+709,2010,Chepauk,DC,SRH,DC,SRH,0,0,Player 160,0
+710,2013,Eden Gardens,GT,SRH,GT,GT,71,8,Player 221,1
+711,2012,Arun Jaitley,RR,RCB,RCB,RCB,0,3,Player 197,1
+712,2019,Chepauk,RCB,DC,DC,DC,0,7,Player 138,1
+713,2014,Rajiv Gandhi,PBKS,GT,PBKS,PBKS,0,0,Player 237,1
+714,2011,Eden Gardens,GT,KKR,KKR,KKR,0,2,Player 80,1
+715,2012,Chepauk,CSK,PBKS,CSK,PBKS,89,0,Player 26,0
+716,2019,Chepauk,LSG,SRH,LSG,LSG,0,6,Player 147,1
+717,2025,Chepauk,SRH,GT,GT,SRH,0,1,Player 216,0
+718,2025,Rajiv Gandhi,DC,SRH,SRH,DC,0,4,Player 223,0
+719,2011,Rajiv Gandhi,RR,KKR,RR,KKR,0,7,Player 92,0
+720,2022,Chepauk,LSG,GT,LSG,GT,87,1,Player 91,0
+721,2021,Wankhede,LSG,DC,LSG,LSG,0,7,Player 114,1
+722,2020,Rajiv Gandhi,KKR,RR,RR,RR,0,0,Player 173,1
+723,2020,Wankhede,PBKS,GT,PBKS,PBKS,51,8,Player 104,1
+724,2016,Eden Gardens,KKR,PBKS,KKR,KKR,0,0,Player 15,1
+725,2021,Wankhede,DC,GT,DC,GT,0,8,Player 212,0
+726,2016,Rajiv Gandhi,RCB,RR,RR,RR,35,0,Player 89,1
+727,2020,Rajiv Gandhi,SRH,GT,SRH,GT,0,0,Player 175,0
+728,2020,Chinnaswamy,RR,LSG,LSG,RR,0,0,Player 114,0
+729,2025,Rajiv Gandhi,SRH,RR,SRH,RR,0,0,Player 63,0
+730,2020,Arun Jaitley,RCB,SRH,RCB,SRH,31,0,Player 16,0
+731,2023,Rajiv Gandhi,MI,CSK,MI,MI,6,4,Player 74,1
+732,2023,Chepauk,PBKS,LSG,PBKS,LSG,0,0,Player 100,0
+733,2013,Chinnaswamy,SRH,MI,SRH,MI,0,9,Player 188,0
+734,2020,Rajiv Gandhi,KKR,LSG,KKR,LSG,38,3,Player 25,0
+735,2009,Wankhede,RR,PBKS,RR,PBKS,0,0,Player 100,0
+736,2009,Eden Gardens,DC,RCB,DC,RCB,0,8,Player 195,0
+737,2019,Rajiv Gandhi,RCB,RR,RCB,RR,0,0,Player 155,0
+738,2019,Arun Jaitley,RR,LSG,LSG,LSG,0,8,Player 121,1
+739,2020,Chepauk,RCB,LSG,LSG,RCB,4,6,Player 81,0
+740,2010,Chinnaswamy,GT,PBKS,GT,GT,0,2,Player 232,1
+741,2011,Chinnaswamy,MI,PBKS,MI,MI,84,2,Player 209,1
+742,2024,Chinnaswamy,PBKS,DC,PBKS,DC,0,3,Player 54,0
+743,2010,Rajiv Gandhi,KKR,DC,DC,DC,0,8,Player 191,1
+744,2014,Chepauk,DC,KKR,DC,DC,0,3,Player 171,1
+745,2010,Wankhede,LSG,SRH,LSG,SRH,0,0,Player 185,0
+746,2024,Arun Jaitley,MI,LSG,LSG,LSG,0,6,Player 139,1
+747,2021,Rajiv Gandhi,CSK,RR,CSK,CSK,58,0,Player 187,1
+748,2018,Chepauk,GT,DC,DC,DC,52,9,Player 12,1
+749,2022,Rajiv Gandhi,LSG,CSK,LSG,CSK,18,2,Player 50,0
+750,2008,Chepauk,LSG,PBKS,LSG,PBKS,0,4,Player 137,0
+751,2012,Wankhede,MI,GT,MI,MI,68,1,Player 83,1
+752,2014,Eden Gardens,GT,DC,GT,GT,0,9,Player 21,1
+753,2022,Rajiv Gandhi,CSK,GT,CSK,CSK,15,0,Player 137,1
+754,2008,Chinnaswamy,KKR,LSG,LSG,LSG,14,0,Player 37,1
+755,2010,Arun Jaitley,GT,RCB,GT,GT,0,0,Player 183,1
+756,2014,Wankhede,RR,SRH,SRH,SRH,37,7,Player 178,1
+757,2024,Arun Jaitley,PBKS,MI,MI,PBKS,0,4,Player 4,0
+758,2012,Wankhede,RCB,KKR,RCB,KKR,0,8,Player 3,0
+759,2022,Rajiv Gandhi,GT,RR,GT,RR,0,1,Player 18,0
+760,2012,Chepauk,LSG,MI,MI,LSG,36,3,Player 40,0
+761,2015,Chinnaswamy,SRH,CSK,CSK,SRH,0,0,Player 177,0
+762,2025,Arun Jaitley,PBKS,SRH,SRH,SRH,47,0,Player 80,1
+763,2011,Chepauk,RCB,CSK,RCB,RCB,48,4,Player 242,1
+764,2008,Chinnaswamy,GT,RCB,GT,RCB,0,0,Player 148,0
+765,2009,Chepauk,PBKS,GT,GT,PBKS,52,1,Player 165,0
+766,2013,Chinnaswamy,LSG,MI,LSG,LSG,0,2,Player 228,1
+767,2013,Chepauk,DC,LSG,DC,LSG,82,2,Player 82,0
+768,2021,Rajiv Gandhi,KKR,GT,KKR,GT,0,0,Player 63,0
+769,2010,Wankhede,KKR,MI,MI,KKR,78,0,Player 247,0
+770,2022,Chepauk,DC,LSG,DC,LSG,0,0,Player 213,0
+771,2023,Rajiv Gandhi,GT,LSG,LSG,GT,0,0,Player 41,0
+772,2010,Eden Gardens,SRH,GT,GT,SRH,0,4,Player 61,0
+773,2018,Arun Jaitley,RCB,SRH,SRH,SRH,3,0,Player 118,1
+774,2025,Wankhede,RCB,DC,DC,RCB,71,0,Player 100,0
+775,2022,Chepauk,SRH,CSK,CSK,SRH,0,1,Player 89,0
+776,2023,Chepauk,MI,RCB,RCB,RCB,0,3,Player 24,1
+777,2019,Arun Jaitley,SRH,CSK,SRH,CSK,86,5,Player 56,0
+778,2013,Chinnaswamy,CSK,KKR,KKR,CSK,18,4,Player 234,0
+779,2014,Arun Jaitley,CSK,DC,DC,CSK,17,0,Player 99,0
+780,2008,Arun Jaitley,PBKS,SRH,SRH,SRH,0,0,Player 15,1
+781,2011,Chepauk,LSG,GT,LSG,GT,0,4,Player 248,0
+782,2009,Chepauk,CSK,MI,CSK,MI,0,0,Player 119,0
+783,2010,Arun Jaitley,CSK,SRH,CSK,CSK,0,5,Player 235,1
+784,2010,Eden Gardens,CSK,SRH,SRH,CSK,33,0,Player 177,0
+785,2013,Chepauk,MI,GT,GT,MI,0,0,Player 246,0
+786,2024,Chinnaswamy,RR,PBKS,RR,PBKS,0,8,Player 142,0
+787,2012,Rajiv Gandhi,SRH,KKR,SRH,SRH,0,5,Player 194,1
+788,2009,Wankhede,PBKS,LSG,PBKS,LSG,0,0,Player 119,0
+789,2023,Chepauk,GT,PBKS,GT,GT,0,0,Player 212,1
+790,2018,Chinnaswamy,SRH,CSK,CSK,CSK,36,9,Player 5,1
+791,2009,Arun Jaitley,SRH,MI,SRH,SRH,0,0,Player 129,1
+792,2025,Chepauk,GT,KKR,GT,GT,37,0,Player 165,1
+793,2015,Chinnaswamy,KKR,GT,KKR,KKR,0,0,Player 103,1
+794,2019,Rajiv Gandhi,CSK,GT,GT,GT,0,0,Player 83,1
+795,2009,Eden Gardens,CSK,LSG,LSG,LSG,0,0,Player 190,1
+796,2018,Eden Gardens,PBKS,LSG,LSG,PBKS,0,0,Player 88,0
+797,2020,Chinnaswamy,PBKS,RR,PBKS,RR,25,4,Player 86,0
+798,2012,Rajiv Gandhi,RCB,CSK,RCB,RCB,78,4,Player 61,1
+799,2018,Arun Jaitley,PBKS,RR,PBKS,RR,0,0,Player 208,0
+800,2008,Eden Gardens,GT,RCB,GT,RCB,14,0,Player 137,0
+801,2011,Arun Jaitley,RR,DC,RR,RR,0,0,Player 221,1
+802,2025,Chepauk,RCB,MI,RCB,RCB,43,4,Player 66,1
+803,2009,Wankhede,KKR,SRH,SRH,SRH,47,0,Player 33,1
+804,2020,Chepauk,DC,GT,GT,DC,0,7,Player 105,0
+805,2014,Arun Jaitley,CSK,PBKS,PBKS,CSK,0,4,Player 233,0
+806,2018,Arun Jaitley,PBKS,RR,PBKS,PBKS,33,0,Player 126,1
+807,2010,Chinnaswamy,CSK,MI,MI,MI,0,0,Player 55,1
+808,2015,Chepauk,RR,GT,GT,GT,68,1,Player 22,1
+809,2008,Eden Gardens,GT,DC,DC,GT,0,4,Player 110,0
+810,2016,Chepauk,RCB,KKR,RCB,RCB,0,6,Player 145,1
+811,2008,Chinnaswamy,KKR,RCB,RCB,KKR,38,4,Player 51,0
+812,2025,Wankhede,CSK,LSG,LSG,CSK,0,9,Player 122,0
+813,2021,Eden Gardens,SRH,LSG,LSG,SRH,85,0,Player 49,0
+814,2017,Eden Gardens,KKR,RR,KKR,KKR,0,7,Player 176,1
+815,2015,Chepauk,MI,PBKS,PBKS,PBKS,0,0,Player 232,1
+816,2008,Arun Jaitley,RCB,PBKS,PBKS,RCB,0,0,Player 37,0
+817,2012,Chepauk,SRH,DC,SRH,SRH,88,3,Player 160,1
+818,2015,Chepauk,SRH,RCB,SRH,SRH,0,6,Player 227,1
+819,2012,Wankhede,CSK,GT,GT,CSK,0,2,Player 48,0
+820,2015,Eden Gardens,SRH,KKR,SRH,KKR,20,4,Player 149,0
+821,2022,Chepauk,SRH,GT,SRH,SRH,7,0,Player 225,1
+822,2013,Rajiv Gandhi,SRH,DC,DC,DC,0,0,Player 23,1
+823,2022,Eden Gardens,SRH,RCB,RCB,RCB,55,6,Player 80,1
+824,2011,Wankhede,KKR,DC,KKR,KKR,0,5,Player 125,1
+825,2023,Eden Gardens,GT,LSG,GT,LSG,34,0,Player 41,0
+826,2018,Arun Jaitley,GT,KKR,KKR,KKR,0,4,Player 149,1
+827,2008,Chepauk,PBKS,CSK,CSK,PBKS,0,9,Player 29,0
+828,2012,Wankhede,MI,GT,MI,GT,0,4,Player 76,0
+829,2022,Eden Gardens,CSK,RR,RR,CSK,61,8,Player 84,0
+830,2009,Chepauk,PBKS,MI,MI,PBKS,0,4,Player 156,0
+831,2023,Chepauk,LSG,PBKS,PBKS,LSG,24,0,Player 9,0
+832,2010,Chinnaswamy,DC,CSK,DC,CSK,0,5,Player 94,0
+833,2012,Arun Jaitley,KKR,DC,KKR,KKR,0,7,Player 17,1
+834,2016,Chinnaswamy,GT,LSG,GT,GT,0,0,Player 94,1
+835,2014,Rajiv Gandhi,LSG,SRH,LSG,SRH,0,0,Player 67,0
+836,2013,Rajiv Gandhi,CSK,GT,GT,CSK,7,0,Player 123,0
+837,2008,Chepauk,MI,CSK,CSK,MI,26,6,Player 248,0
+838,2018,Wankhede,SRH,GT,GT,SRH,0,0,Player 198,0
+839,2012,Eden Gardens,SRH,RCB,RCB,SRH,12,0,Player 76,0
+840,2010,Eden Gardens,LSG,SRH,LSG,LSG,34,0,Player 92,1
+841,2011,Wankhede,RR,GT,GT,RR,0,0,Player 83,0
+842,2012,Chepauk,KKR,GT,KKR,KKR,3,0,Player 143,1
+843,2017,Chepauk,DC,CSK,CSK,CSK,0,0,Player 147,1
+844,2016,Rajiv Gandhi,RR,LSG,RR,RR,0,8,Player 21,1
+845,2016,Chepauk,MI,RCB,RCB,MI,16,6,Player 57,0
+846,2010,Chepauk,GT,PBKS,GT,GT,0,0,Player 71,1
+847,2009,Chinnaswamy,CSK,MI,MI,MI,21,0,Player 48,1
+848,2021,Chepauk,RR,GT,GT,GT,0,8,Player 48,1
+849,2014,Arun Jaitley,CSK,KKR,CSK,CSK,0,8,Player 219,1
+850,2022,Chepauk,RCB,DC,RCB,RCB,34,2,Player 79,1
+851,2021,Wankhede,MI,RCB,RCB,MI,54,0,Player 170,0
+852,2008,Chinnaswamy,CSK,RCB,CSK,RCB,56,0,Player 173,0
+853,2016,Wankhede,SRH,GT,GT,GT,31,0,Player 172,1
+854,2013,Wankhede,RR,MI,RR,MI,7,9,Player 165,0
+855,2021,Rajiv Gandhi,DC,LSG,DC,DC,36,0,Player 169,1
+856,2008,Chinnaswamy,KKR,RCB,KKR,KKR,22,9,Player 18,1
+857,2015,Arun Jaitley,SRH,LSG,SRH,LSG,13,5,Player 146,0
+858,2016,Arun Jaitley,CSK,LSG,CSK,CSK,0,4,Player 203,1
+859,2013,Chinnaswamy,LSG,RCB,LSG,LSG,35,0,Player 69,1
+860,2023,Eden Gardens,SRH,LSG,LSG,SRH,0,2,Player 164,0
+861,2016,Chepauk,DC,GT,DC,GT,0,9,Player 248,0
+862,2014,Arun Jaitley,LSG,GT,GT,GT,0,0,Player 95,1
+863,2013,Wankhede,DC,PBKS,DC,DC,81,0,Player 50,1
+864,2014,Chinnaswamy,CSK,PBKS,PBKS,PBKS,0,5,Player 90,1
+865,2011,Chinnaswamy,LSG,SRH,SRH,LSG,0,0,Player 25,0
+866,2015,Arun Jaitley,SRH,RCB,RCB,SRH,0,3,Player 169,0
+867,2019,Rajiv Gandhi,MI,SRH,SRH,MI,0,2,Player 101,0
+868,2017,Chepauk,DC,GT,DC,DC,0,3,Player 100,1
+869,2023,Wankhede,RCB,SRH,RCB,RCB,85,1,Player 236,1
+870,2013,Chepauk,DC,LSG,DC,DC,0,7,Player 106,1
+871,2021,Arun Jaitley,CSK,RCB,RCB,RCB,34,9,Player 182,1
+872,2015,Chinnaswamy,LSG,KKR,LSG,KKR,0,0,Player 140,0
+873,2016,Arun Jaitley,MI,RR,MI,RR,51,0,Player 241,0
+874,2013,Eden Gardens,RR,LSG,LSG,RR,0,0,Player 47,0
+875,2023,Arun Jaitley,LSG,CSK,CSK,CSK,0,0,Player 209,1
+876,2009,Chinnaswamy,PBKS,SRH,SRH,SRH,0,0,Player 172,1
+877,2011,Chinnaswamy,SRH,LSG,LSG,LSG,0,0,Player 163,1
+878,2009,Chepauk,MI,RR,RR,RR,52,2,Player 230,1
+879,2024,Rajiv Gandhi,PBKS,DC,PBKS,DC,0,0,Player 225,0
+880,2016,Arun Jaitley,RR,LSG,LSG,RR,0,0,Player 30,0
+881,2025,Wankhede,DC,RCB,RCB,RCB,0,0,Player 41,1
+882,2016,Eden Gardens,LSG,KKR,LSG,KKR,0,3,Player 156,0
+883,2016,Chinnaswamy,GT,CSK,CSK,CSK,0,0,Player 45,1
+884,2017,Wankhede,DC,GT,DC,GT,0,0,Player 33,0
+885,2021,Chinnaswamy,PBKS,LSG,PBKS,PBKS,0,1,Player 21,1
+886,2019,Chinnaswamy,CSK,SRH,SRH,CSK,0,0,Player 163,0
+887,2020,Chinnaswamy,DC,LSG,DC,DC,0,0,Player 146,1
+888,2017,Eden Gardens,LSG,SRH,LSG,LSG,0,2,Player 193,1
+889,2022,Chepauk,CSK,RR,RR,CSK,73,0,Player 233,0
+890,2020,Wankhede,MI,GT,GT,MI,0,0,Player 36,0
+891,2013,Wankhede,DC,LSG,DC,DC,0,0,Player 121,1
+892,2015,Chepauk,CSK,GT,CSK,GT,83,0,Player 144,0
+893,2011,Chepauk,GT,MI,MI,MI,0,0,Player 109,1
+894,2025,Chepauk,KKR,LSG,LSG,KKR,0,6,Player 199,0
+895,2016,Wankhede,PBKS,DC,DC,PBKS,0,4,Player 180,0
+896,2021,Chepauk,RR,LSG,LSG,RR,0,2,Player 147,0
+897,2017,Chinnaswamy,MI,GT,GT,GT,0,4,Player 48,1
+898,2011,Rajiv Gandhi,RR,GT,RR,GT,52,9,Player 215,0
+899,2013,Wankhede,KKR,PBKS,PBKS,KKR,46,2,Player 118,0
+900,2018,Arun Jaitley,LSG,GT,GT,GT,11,2,Player 199,1
+901,2020,Wankhede,LSG,CSK,LSG,LSG,26,0,Player 126,1
+902,2022,Eden Gardens,DC,GT,DC,DC,0,4,Player 138,1
+903,2013,Rajiv Gandhi,MI,KKR,KKR,MI,83,5,Player 132,0
+904,2012,Rajiv Gandhi,LSG,DC,DC,DC,77,0,Player 232,1
+905,2011,Chepauk,DC,CSK,DC,DC,0,0,Player 159,1
+906,2015,Chepauk,KKR,RR,KKR,RR,0,0,Player 84,0
+907,2009,Rajiv Gandhi,RR,GT,GT,GT,54,0,Player 16,1
+908,2010,Eden Gardens,RCB,RR,RR,RCB,0,0,Player 32,0
+909,2018,Chepauk,RCB,PBKS,RCB,RCB,0,0,Player 172,1
+910,2011,Wankhede,CSK,MI,CSK,MI,0,1,Player 109,0
+911,2025,Arun Jaitley,LSG,PBKS,PBKS,PBKS,52,5,Player 17,1
+912,2018,Eden Gardens,PBKS,CSK,CSK,PBKS,66,1,Player 211,0
+913,2020,Chepauk,DC,RR,RR,RR,0,0,Player 80,1
+914,2020,Chepauk,MI,RCB,MI,MI,12,8,Player 123,1
+915,2020,Wankhede,RR,GT,GT,RR,6,0,Player 115,0
+916,2017,Arun Jaitley,KKR,DC,DC,DC,57,0,Player 227,1
+917,2015,Chinnaswamy,CSK,SRH,SRH,CSK,43,0,Player 73,0
+918,2008,Eden Gardens,LSG,RR,RR,RR,74,0,Player 195,1
+919,2017,Chepauk,RCB,RR,RCB,RCB,0,1,Player 204,1
+920,2018,Wankhede,CSK,RR,CSK,RR,0,4,Player 74,0
+921,2011,Chepauk,SRH,KKR,SRH,SRH,0,0,Player 6,1
+922,2016,Chinnaswamy,SRH,RCB,SRH,RCB,0,1,Player 26,0
+923,2010,Chinnaswamy,RR,LSG,RR,RR,0,6,Player 105,1
+924,2016,Chinnaswamy,GT,RR,RR,GT,2,8,Player 28,0
+925,2018,Arun Jaitley,CSK,SRH,CSK,CSK,0,0,Player 77,1
+926,2008,Eden Gardens,LSG,RR,RR,LSG,69,8,Player 179,0
+927,2017,Eden Gardens,GT,RR,GT,RR,60,0,Player 209,0
+928,2014,Eden Gardens,DC,LSG,LSG,LSG,6,0,Player 3,1
+929,2015,Rajiv Gandhi,KKR,CSK,KKR,KKR,62,0,Player 206,1
+930,2009,Eden Gardens,DC,KKR,DC,KKR,46,3,Player 75,0
+931,2019,Arun Jaitley,PBKS,LSG,LSG,PBKS,89,1,Player 204,0
+932,2015,Wankhede,GT,SRH,GT,SRH,72,0,Player 49,0
+933,2023,Rajiv Gandhi,MI,RCB,MI,RCB,0,0,Player 223,0
+934,2008,Wankhede,SRH,GT,GT,SRH,84,5,Player 69,0
+935,2012,Eden Gardens,GT,RCB,RCB,GT,0,9,Player 179,0
+936,2023,Arun Jaitley,CSK,LSG,LSG,CSK,0,2,Player 224,0
+937,2019,Chinnaswamy,RR,PBKS,RR,PBKS,12,0,Player 73,0
+938,2009,Wankhede,RCB,SRH,SRH,SRH,0,5,Player 109,1
+939,2023,Rajiv Gandhi,GT,RR,GT,GT,88,9,Player 243,1
+940,2021,Arun Jaitley,SRH,LSG,SRH,SRH,0,0,Player 172,1
+941,2024,Chepauk,PBKS,SRH,SRH,PBKS,0,9,Player 187,0
+942,2017,Eden Gardens,RR,LSG,LSG,LSG,0,0,Player 222,1
+943,2018,Eden Gardens,RR,SRH,SRH,SRH,14,9,Player 240,1
+944,2020,Arun Jaitley,LSG,CSK,CSK,CSK,0,0,Player 1,1
+945,2023,Rajiv Gandhi,GT,KKR,KKR,KKR,0,4,Player 235,1
+946,2022,Wankhede,DC,MI,MI,DC,0,0,Player 135,0
+947,2014,Wankhede,GT,KKR,GT,KKR,0,0,Player 177,0
+948,2014,Wankhede,DC,MI,MI,DC,0,7,Player 248,0
+949,2013,Wankhede,RR,PBKS,RR,PBKS,31,0,Player 4,0
+950,2011,Arun Jaitley,CSK,MI,MI,MI,22,0,Player 4,1
+951,2014,Chinnaswamy,PBKS,SRH,SRH,PBKS,60,9,Player 129,0
+952,2008,Chinnaswamy,PBKS,SRH,SRH,PBKS,0,0,Player 1,0
+953,2013,Chepauk,LSG,GT,GT,LSG,0,0,Player 198,0
+954,2025,Wankhede,RCB,CSK,CSK,CSK,0,8,Player 63,1
+955,2025,Rajiv Gandhi,DC,CSK,DC,CSK,0,8,Player 165,0
+956,2013,Wankhede,GT,RCB,GT,RCB,68,4,Player 39,0
+957,2013,Chepauk,KKR,SRH,SRH,SRH,16,2,Player 135,1
+958,2024,Eden Gardens,PBKS,RCB,PBKS,RCB,0,0,Player 167,0
+959,2019,Wankhede,KKR,CSK,KKR,KKR,0,2,Player 149,1
+960,2019,Eden Gardens,SRH,PBKS,PBKS,SRH,39,4,Player 34,0
+961,2014,Rajiv Gandhi,KKR,MI,KKR,KKR,35,6,Player 104,1
+962,2010,Chepauk,KKR,LSG,KKR,LSG,41,0,Player 55,0
+963,2023,Eden Gardens,SRH,DC,SRH,DC,48,9,Player 99,0
+964,2015,Wankhede,PBKS,CSK,PBKS,PBKS,11,3,Player 107,1
+965,2016,Arun Jaitley,CSK,SRH,SRH,CSK,28,0,Player 46,0
+966,2022,Rajiv Gandhi,LSG,DC,DC,DC,0,0,Player 206,1
+967,2022,Arun Jaitley,LSG,DC,LSG,LSG,0,7,Player 138,1
+968,2015,Arun Jaitley,DC,LSG,LSG,DC,0,8,Player 32,0
+969,2016,Wankhede,KKR,RCB,KKR,RCB,0,7,Player 60,0
+970,2016,Eden Gardens,CSK,LSG,CSK,CSK,23,2,Player 40,1
+971,2023,Eden Gardens,RCB,PBKS,PBKS,PBKS,0,0,Player 10,1
+972,2023,Eden Gardens,PBKS,RCB,PBKS,RCB,89,0,Player 205,0
+973,2011,Chinnaswamy,LSG,PBKS,PBKS,LSG,0,5,Player 67,0
+974,2015,Wankhede,SRH,RCB,RCB,SRH,46,0,Player 209,0
+975,2019,Wankhede,DC,GT,DC,GT,0,9,Player 217,0
+976,2010,Chepauk,PBKS,RCB,PBKS,RCB,41,3,Player 63,0
+977,2013,Rajiv Gandhi,MI,RR,MI,MI,39,0,Player 219,1
+978,2011,Rajiv Gandhi,DC,MI,MI,DC,0,4,Player 124,0
+979,2011,Rajiv Gandhi,DC,MI,MI,MI,0,0,Player 95,1
+980,2017,Arun Jaitley,MI,DC,DC,MI,42,0,Player 102,0
+981,2009,Eden Gardens,RR,MI,RR,RR,0,0,Player 141,1
+982,2010,Wankhede,PBKS,RCB,PBKS,RCB,36,0,Player 44,0
+983,2017,Arun Jaitley,MI,DC,MI,DC,35,0,Player 4,0
+984,2018,Arun Jaitley,MI,DC,DC,MI,0,9,Player 131,0
+985,2018,Chinnaswamy,KKR,RR,RR,RR,0,0,Player 96,1
+986,2012,Eden Gardens,PBKS,MI,PBKS,MI,0,0,Player 139,0
+987,2016,Chinnaswamy,PBKS,RR,PBKS,RR,9,0,Player 11,0
+988,2008,Wankhede,GT,RR,RR,RR,0,4,Player 49,1
+989,2011,Wankhede,SRH,RCB,RCB,RCB,0,8,Player 29,1
+990,2021,Eden Gardens,PBKS,RCB,RCB,PBKS,0,0,Player 37,0
+991,2012,Chepauk,RCB,RR,RCB,RCB,0,0,Player 95,1
+992,2022,Eden Gardens,RR,GT,RR,GT,0,0,Player 167,0
+993,2011,Rajiv Gandhi,MI,GT,MI,MI,0,4,Player 79,1
+994,2025,Rajiv Gandhi,DC,CSK,CSK,CSK,0,2,Player 88,1
+995,2015,Chinnaswamy,DC,RR,RR,RR,0,8,Player 113,1
+996,2014,Chinnaswamy,RR,SRH,SRH,RR,0,2,Player 21,0
+997,2020,Eden Gardens,KKR,CSK,CSK,KKR,0,1,Player 16,0
+998,2010,Chinnaswamy,SRH,GT,GT,GT,0,9,Player 80,1
+999,2009,Rajiv Gandhi,RR,RCB,RR,RR,62,7,Player 216,1
+1000,2015,Chepauk,SRH,CSK,CSK,SRH,59,2,Player 234,0
+1001,2021,Wankhede,MI,LSG,MI,MI,52,0,Player 109,1
+1002,2022,Chinnaswamy,RR,KKR,KKR,RR,5,6,Player 31,0
+1003,2019,Eden Gardens,RR,KKR,KKR,RR,0,8,Player 117,0
+1004,2025,Chepauk,SRH,PBKS,SRH,SRH,0,0,Player 168,1
+1005,2021,Eden Gardens,GT,SRH,SRH,SRH,0,0,Player 29,1
+1006,2010,Eden Gardens,RCB,RR,RCB,RR,0,0,Player 235,0
+1007,2010,Eden Gardens,PBKS,LSG,PBKS,PBKS,87,2,Player 195,1
+1008,2014,Arun Jaitley,DC,PBKS,DC,PBKS,41,2,Player 183,0
+1009,2011,Chepauk,DC,CSK,CSK,CSK,67,8,Player 50,1
+1010,2015,Chinnaswamy,LSG,KKR,KKR,KKR,0,0,Player 111,1
+1011,2025,Chinnaswamy,KKR,SRH,SRH,KKR,0,4,Player 116,0
+1012,2020,Eden Gardens,GT,RCB,RCB,RCB,0,0,Player 77,1
+1013,2018,Arun Jaitley,RR,KKR,KKR,RR,0,3,Player 147,0
+1014,2023,Chinnaswamy,RCB,GT,GT,RCB,0,3,Player 119,0
+1015,2018,Chinnaswamy,LSG,PBKS,LSG,PBKS,78,6,Player 201,0
+1016,2017,Chepauk,CSK,RCB,CSK,RCB,0,0,Player 80,0
+1017,2020,Wankhede,LSG,SRH,LSG,LSG,46,6,Player 207,1
+1018,2016,Wankhede,RCB,CSK,CSK,CSK,0,0,Player 28,1
+1019,2013,Rajiv Gandhi,SRH,DC,SRH,DC,0,0,Player 19,0
+1020,2013,Rajiv Gandhi,DC,RCB,RCB,DC,16,0,Player 192,0
+1021,2013,Eden Gardens,PBKS,DC,DC,PBKS,10,0,Player 176,0
+1022,2009,Wankhede,SRH,RR,RR,SRH,81,0,Player 35,0
+1023,2019,Eden Gardens,DC,PBKS,PBKS,PBKS,45,0,Player 80,1
+1024,2012,Eden Gardens,SRH,RR,SRH,RR,0,9,Player 5,0
+1025,2021,Eden Gardens,GT,RCB,RCB,RCB,72,0,Player 187,1
+1026,2022,Wankhede,MI,PBKS,PBKS,MI,42,9,Player 158,0
+1027,2018,Chinnaswamy,RCB,SRH,RCB,SRH,80,9,Player 214,0
+1028,2022,Eden Gardens,RCB,KKR,RCB,RCB,4,0,Player 187,1
+1029,2020,Chinnaswamy,KKR,DC,KKR,DC,45,0,Player 34,0
+1030,2014,Arun Jaitley,DC,RCB,DC,RCB,0,1,Player 88,0
+1031,2024,Rajiv Gandhi,CSK,LSG,LSG,LSG,0,0,Player 64,1
+1032,2010,Chepauk,SRH,PBKS,SRH,PBKS,57,0,Player 151,0
+1033,2015,Chepauk,MI,RCB,RCB,RCB,0,3,Player 171,1
+1034,2023,Arun Jaitley,GT,CSK,GT,GT,0,2,Player 107,1
+1035,2010,Rajiv Gandhi,KKR,RR,KKR,KKR,64,0,Player 221,1
+1036,2013,Eden Gardens,GT,LSG,GT,LSG,51,5,Player 100,0
+1037,2011,Arun Jaitley,CSK,RR,RR,CSK,36,0,Player 21,0
+1038,2025,Arun Jaitley,CSK,LSG,CSK,LSG,65,3,Player 44,0
+1039,2013,Rajiv Gandhi,KKR,MI,KKR,KKR,30,0,Player 97,1
+1040,2014,Rajiv Gandhi,MI,CSK,CSK,MI,32,0,Player 126,0
+1041,2016,Chepauk,DC,CSK,DC,DC,0,8,Player 97,1
+1042,2023,Chinnaswamy,MI,LSG,LSG,LSG,43,5,Player 64,1
+1043,2009,Wankhede,SRH,CSK,SRH,SRH,68,4,Player 172,1
+1044,2010,Wankhede,GT,KKR,KKR,KKR,0,0,Player 239,1
+1045,2020,Chepauk,RR,KKR,KKR,RR,0,0,Player 145,0
+1046,2016,Chepauk,RR,SRH,SRH,SRH,12,6,Player 169,1
+1047,2021,Rajiv Gandhi,RR,CSK,RR,RR,0,0,Player 61,1
+1048,2018,Chinnaswamy,RCB,DC,RCB,RCB,77,0,Player 102,1
+1049,2011,Chinnaswamy,PBKS,GT,PBKS,GT,0,0,Player 197,0
+1050,2015,Arun Jaitley,RR,PBKS,PBKS,RR,0,2,Player 174,0
+1051,2017,Eden Gardens,LSG,GT,GT,GT,0,2,Player 19,1
+1052,2019,Wankhede,SRH,LSG,SRH,SRH,36,4,Player 190,1
+1053,2023,Eden Gardens,CSK,MI,CSK,MI,7,4,Player 144,0
+1054,2024,Chinnaswamy,PBKS,SRH,SRH,PBKS,68,7,Player 115,0
+1055,2015,Chinnaswamy,SRH,LSG,SRH,LSG,6,1,Player 209,0
+1056,2016,Chepauk,CSK,DC,DC,CSK,0,8,Player 220,0
+1057,2009,Eden Gardens,RCB,KKR,KKR,RCB,0,2,Player 110,0
+1058,2018,Arun Jaitley,SRH,LSG,LSG,LSG,0,6,Player 204,1
+1059,2014,Chinnaswamy,KKR,SRH,SRH,KKR,89,0,Player 75,0
+1060,2011,Arun Jaitley,RR,DC,DC,DC,50,2,Player 190,1
+1061,2021,Arun Jaitley,PBKS,KKR,PBKS,KKR,0,9,Player 154,0
+1062,2015,Wankhede,DC,MI,DC,MI,0,0,Player 108,0
+1063,2014,Eden Gardens,GT,DC,GT,DC,0,0,Player 220,0
+1064,2014,Wankhede,GT,LSG,GT,LSG,38,0,Player 174,0
+1065,2009,Chinnaswamy,RCB,SRH,RCB,SRH,77,6,Player 241,0
+1066,2023,Arun Jaitley,SRH,CSK,SRH,SRH,0,7,Player 155,1
+1067,2021,Eden Gardens,CSK,SRH,CSK,SRH,84,7,Player 79,0
+1068,2009,Chepauk,RR,LSG,RR,RR,0,9,Player 176,1
+1069,2018,Wankhede,CSK,KKR,CSK,KKR,67,8,Player 27,0
+1070,2011,Eden Gardens,LSG,RR,RR,LSG,0,2,Player 113,0
+1071,2024,Wankhede,GT,CSK,GT,GT,69,0,Player 219,1
+1072,2024,Eden Gardens,LSG,MI,MI,LSG,0,9,Player 181,0
+1073,2024,Chepauk,MI,LSG,LSG,LSG,0,1,Player 90,1
+1074,2020,Wankhede,MI,RCB,MI,RCB,19,0,Player 76,0
+1075,2012,Rajiv Gandhi,DC,PBKS,DC,PBKS,0,4,Player 31,0
+1076,2017,Chinnaswamy,MI,PBKS,PBKS,MI,0,2,Player 126,0
+1077,2023,Eden Gardens,RR,LSG,RR,LSG,0,0,Player 4,0
+1078,2025,Arun Jaitley,RR,LSG,RR,LSG,0,7,Player 139,0
+1079,2014,Eden Gardens,PBKS,MI,PBKS,MI,40,0,Player 44,0
+1080,2021,Arun Jaitley,MI,DC,MI,MI,0,9,Player 102,1
+1081,2017,Chinnaswamy,RCB,PBKS,PBKS,RCB,57,5,Player 219,0
+1082,2021,Chepauk,RR,PBKS,RR,RR,48,1,Player 19,1
+1083,2010,Chepauk,GT,LSG,GT,LSG,0,0,Player 193,0
+1084,2012,Chepauk,DC,MI,MI,MI,65,5,Player 242,1
+1085,2019,Arun Jaitley,PBKS,GT,PBKS,GT,37,4,Player 89,0
+1086,2011,Wankhede,SRH,CSK,SRH,SRH,0,8,Player 102,1
+1087,2014,Chinnaswamy,MI,PBKS,MI,MI,0,3,Player 199,1
+1088,2019,Rajiv Gandhi,RCB,SRH,SRH,SRH,0,9,Player 184,1
+1089,2022,Eden Gardens,LSG,RR,LSG,LSG,59,6,Player 100,1
+1090,2019,Arun Jaitley,LSG,MI,LSG,LSG,0,0,Player 154,1
+1091,2025,Chepauk,KKR,RR,KKR,KKR,0,7,Player 240,1
+1092,2018,Wankhede,DC,CSK,CSK,CSK,36,2,Player 65,1
+1093,2020,Chinnaswamy,MI,PBKS,MI,MI,0,7,Player 225,1
+1094,2018,Eden Gardens,RCB,CSK,CSK,RCB,0,0,Player 27,0
+1095,2024,Eden Gardens,PBKS,RR,PBKS,RR,40,0,Player 5,0
+1096,2009,Chepauk,GT,KKR,GT,GT,0,1,Player 117,1
+1097,2012,Eden Gardens,PBKS,MI,MI,MI,0,2,Player 8,1
+1098,2013,Chepauk,GT,KKR,GT,GT,26,7,Player 137,1
+1099,2018,Wankhede,RCB,MI,RCB,MI,78,9,Player 150,0
+1100,2010,Chepauk,MI,RR,MI,RR,0,5,Player 128,0
