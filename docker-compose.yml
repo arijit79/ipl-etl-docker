@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ipl
+      POSTGRES_PASSWORD: ipl
+      POSTGRES_DB: ipl
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ipl -d ipl"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  etl:
+    build: .
+    command: ["python", "etl/etl.py"]
+    environment:
+      DATABASE_URL: postgresql+psycopg2://ipl:ipl@db:5432/ipl
+    depends_on:
+      db:
+        condition: service_healthy
+  dashboard:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg2://ipl:ipl@db:5432/ipl
+    ports:
+      - "8501:8501"
+    depends_on:
+      - etl
+volumes:
+  pgdata:
